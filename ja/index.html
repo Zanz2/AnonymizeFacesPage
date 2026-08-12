@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anonymize Faces サポート</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+            line-height: 1.6;
+            background-color: #f0f7f8;
+            color: #333;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+        }
+
+        .lang-switcher {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+        }
+
+        .lang-switcher a {
+            color: #47949e;
+            text-decoration: none;
+            margin: 0 6px;
+        }
+
+        .lang-switcher a:hover {
+            text-decoration: underline;
+        }
+
+        .lang-switcher span {
+            margin: 0 6px;
+            color: #2c5b60;
+            font-weight: 600;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            color: #2c5b60;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #718096;
+            font-size: 1.1rem;
+        }
+
+        h2 {
+            color: #2c5b60;
+            font-size: 1.8rem;
+            margin: 30px 0 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        .faq-container {
+            display: grid;
+            gap: 20px;
+        }
+
+        .faq-item {
+            background-color: #f8fafc;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .faq-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .question {
+            font-weight: 600;
+            color: #2c5b60;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+
+        .answer {
+            color: #4a5568;
+        }
+
+        .contact-section {
+            background-color: #eaf5f6;
+            border-radius: 8px;
+            padding: 30px;
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        .contact-section p {
+            margin-bottom: 20px;
+        }
+
+        .contact-button {
+            display: inline-block;
+            background-color: #47949e;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+        }
+
+        .contact-button:hover {
+            background-color: #37767e;
+        }
+
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            color: #718096;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #47949e;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: #2c5b60;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav class="lang-switcher">
+            <a href="../">English</a> |
+            <a href="../de/">Deutsch</a> |
+            <a href="../zh/">中文</a> |
+            <a href="../ko/">한국어</a> |
+            <span>日本語</span>
+        </nav>
+
+        <header>
+            <h1>Anonymize Faces サポート</h1>
+            <p class="subtitle">よくあるご質問への回答をご覧いただくか、メールでお問い合わせください</p>
+            <p class="subtitle">ご注意：アプリ本体の表示言語は現在英語のみです。以下の文中で「Anonymized」「Realistic Face」のようにかぎ括弧で示した名称は、アプリ内でも英語のまま表示されます。</p>
+        </header>
+
+        <h2>よくあるご質問</h2>
+
+        <div class="faq-container">
+
+            <div class="faq-item">
+                <p class="question">Anonymize Faces は写真や動画をどこかにアップロードしますか？</p>
+                <p class="answer">いいえ。顔検出と匿名化処理はすべてお使いの端末内で完結しており、当方や第三者にアップロードされることは一切ありません。詳しくは<a href="privacy_policy">プライバシーポリシー</a>をご覧ください。</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="question">これによって元の写真が変更されたり削除されたりしますか？</p>
+                <p class="answer">いいえ。元の写真が変更されることはありません。匿名化されたコピーは、写真ライブラリ内の「Anonymized」という別のアルバムに保存されるため、元の写真や動画はそのまま保たれます。</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="question">アプリが顔を見逃してしまいました。どう対処すればよいですか？</p>
+                <p class="answer">確認画面で、自動検出が見逃した箇所（顔、またはその他隠したい部分）を手動で範囲指定できます。指定した箇所は、他の部分と同じスタイルで匿名化されます。</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="question">「Realistic Face」の結果が変だったり乱れて見えたりします。故障でしょうか？</p>
+                <p class="answer">必ずしもそうとは限りません。端末内でのAI生成の品質は、元の写真に写っている顔の大きさや鮮明さによって左右されます。処理後は、個々の顔を何度でも無料で再生成できます。対象の顔をタップして「Try Again」（もう一度試す）を選択してください。</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="question">動画では「Realistic Face」やその他のPro機能を使えないのはなぜですか？</p>
+                <p class="answer">現在、動画の匿名化はピクセル化のみに対応しています。AIによる顔生成はフレーム単位で処理され、前後のフレームとの整合性を考慮しないため、動画では目立つちらつきが発生してしまいます。また、現時点では端末内で動画のフレームレートに対応できるほどの処理速度もありません。</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="question">Pro機能（「Realistic Face」、動画の匿名化、メタデータのカスタム設定、履歴）はどうすれば利用できますか？</p>
+                <p class="answer">Proは、アプリ内で購入できる月額または年額の自動更新サブスクリプションとしてご利用いただけます。サブスクリプションの詳しい条件については<a href="terms_of_service">利用規約</a>をご覧ください。</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="question">サブスクリプションを解約するにはどうすればよいですか？</p>
+                <p class="answer">サブスクリプションはアプリ内ではなく、Apple IDを通じてすべて管理されます。iPhoneの「設定」→ 上部のご自身のお名前 →「サブスクリプション」に進み、Anonymize Facesを見つけてそこから解約してください。</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="question">アプリは写真から位置情報などのメタデータを削除しますか？</p>
+                <p class="answer">はい。デフォルトでは、匿名化されたすべてのコピーから位置情報、タイムスタンプ、端末のメタデータが削除されます。Pro加入者は、これらを削除する代わりに、設定でご自身が指定した位置情報や日付を記録することも選択できます。</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="question">気に入るかどうか分かりません。加入前にProを試すことはできますか？</p>
+                <p class="answer">年額プランに現在お試し特典が用意されているか、アプリ内でご確認ください。ご加入前にご不明な点がございましたら、お気軽にメールでお問い合わせください！</p>
+            </div>
+
+        </div>
+
+        <div class="contact-section">
+            <h2>まだ疑問が解決しませんか？</h2>
+            <p>メールにはできるだけ当日中に返信するよう努めておりますが、時差の関係で難しい場合もございます。</p>
+            <a href="mailto:garazraz@outlook.com?subject=[Anonymize Faces] <お問い合わせ内容>" class="contact-button">お問い合わせ</a>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Anonymize Faces. 全著作権所有。</p>
+            <p><a href="privacy_policy">プライバシーポリシー</a> · <a href="terms_of_service">利用規約</a></p>
+        </footer>
+    </div>
+</body>
+</html>
