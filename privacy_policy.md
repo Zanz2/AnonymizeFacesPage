@@ -2,7 +2,7 @@
 
 # Privacy Policy for Anonymize Faces
 
-**Effective Date: August 12, 2026**
+**Effective Date: August 19, 2026**
 
 ## Introduction
 
@@ -31,6 +31,48 @@ Our app is designed with privacy as its core purpose. We do not collect:
 - Face and person detection (Apple's on-device Vision framework) and anonymization (on-device image processing, including on-device AI for the optional Realistic Face feature) all run locally, entirely on your device.
 - Anonymized results are saved to a separate "Anonymized" album in your Photos library. Your original photos and videos are never modified.
 - None of this — your originals, your anonymized results, or anything in between — is ever transmitted to us or to any third party.
+
+## Face Data
+
+Anonymize Faces exists specifically to detect and obscure faces, so this section explains that
+process in full detail, separately from the general summary above.
+
+**What face data is created.** When you pick a photo or video, Apple's on-device Vision framework
+analyzes it to locate faces (`VNDetectFaceRectanglesRequest`, and — depending on the redaction
+style you choose — `VNDetectFaceLandmarksRequest`). This produces only geometric data: the pixel
+coordinates of a bounding box around each face, and, for a few redaction styles, a small number of
+facial landmark points (such as eye position or face outline) used purely to shape the redaction
+correctly. The app does not create a face embedding, biometric template, or any other
+representation designed to identify or re-identify a person, and this data cannot be used to
+determine who a face belongs to.
+
+**How it's used.** This geometric data is used only to tell the app where to draw a blur,
+pixelation, solid block, or AI-generated replacement over each detected face. It is never used for
+facial recognition, identity verification, authentication, advertising, profiling, or any purpose
+beyond producing the anonymized photo or video you requested.
+
+**Storage and retention.** This face data exists only in memory while a photo or video is being
+processed, and is discarded as soon as that item finishes processing — at the very latest, when the
+app is closed. It is never written to disk on its own. The only things ever saved to disk are: (1)
+the anonymized output you choose to save, which by design no longer contains the original,
+identifiable face pixels in the areas that were detected and redacted, and (2) for Pro subscribers
+who use the optional in-app History feature, a small downscaled thumbnail of that same
+already-anonymized output (never the original face) — stored locally on the device and deletable by
+the user at any time from within the app.
+
+**Sharing.** Face data is never shared with any third party, and is never transmitted anywhere,
+including to us. Detection and processing happen entirely on-device; the app makes no network calls
+that could send photos, videos, detected face regions, or any data derived from them off the
+device.
+
+**Storage location.** Nowhere off-device. All face data lives only in your device's memory during
+processing, on hardware you control, for as long as it takes to produce your anonymized result.
+
+**Deletion.** Because face data is never persisted beyond the single operation that created it,
+there is nothing to separately request deletion of — it stops existing on its own once that photo
+or video finishes processing. Anonymized results saved to your Photos library, and History
+thumbnails (both of which never contain the original detected face data, only the already-redacted
+output), can be deleted by you at any time through the Photos app or the in-app History screen.
 
 ## Photo & Video Metadata
 
