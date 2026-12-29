@@ -1,4 +1,4 @@
-[English](../terms_of_service) | [Deutsch](../de/terms_of_service) | [中文](../zh/terms_of_service) | **한국어** | [日本語](../ja/terms_of_service)
+[English](../terms_of_service) | [Deutsch](../de/terms_of_service) | [Español](../es/terms_of_service) | [Français](../fr/terms_of_service) | [中文](../zh/terms_of_service) | **한국어** | [日本語](../ja/terms_of_service)
 
 # Anonymize Faces 이용약관
 
@@ -14,7 +14,7 @@ Anonymize Faces는 사용자가 선택한 사진과 동영상 속 얼굴(현재 
 
 ## 라이선스
 
-본 약관에 따라, 저희는 사용자가 소유하거나 관리하는 Apple 기기에서 본 앱을 이용할 수 있는 제한적이고, 비독점적이며, 양도 불가능하고, 철회 가능한 라이선스를 부여합니다. 이는 개인적, 비상업적 용도로만 제한되며, Apple의 [라이선스 애플리케이션 최종 사용자 사용권 계약](https://www.apple.com/legal/internal/terms/site/itunes/dev/stdeula/)의 적용을 함께 받습니다. 해당 계약은 본 앱 이용에도 동일하게 적용됩니다.
+본 약관에 따라, 저희는 사용자가 소유하거나 관리하는 Apple 기기에서 본 앱을 이용할 수 있는 제한적이고, 비독점적이며, 양도 불가능하고, 철회 가능한 라이선스를 부여합니다. 이는 개인적, 비상업적 용도로만 제한되며, Apple의 [라이선스 애플리케이션 최종 사용자 사용권 계약](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)의 적용을 함께 받습니다. 해당 계약은 본 앱 이용에도 동일하게 적용됩니다.
 
 ## 사용자의 콘텐츠
 

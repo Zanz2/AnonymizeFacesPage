@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayuda de Anonymize Faces</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: #f0f7f8;
+            color: #333;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+        }
+
+        .lang-switcher {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+        }
+
+        .lang-switcher a {
+            color: #47949e;
+            text-decoration: none;
+            margin: 0 6px;
+        }
+
+        .lang-switcher a:hover {
+            text-decoration: underline;
+        }
+
+        .lang-switcher span {
+            margin: 0 6px;
+            color: #2c5b60;
+            font-weight: 600;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            color: #2c5b60;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #718096;
+            font-size: 1.1rem;
+        }
+
+        h2 {
+            color: #2c5b60;
+            font-size: 1.8rem;
+            margin: 30px 0 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        .faq-container {
+            display: grid;
+            gap: 20px;
+        }
+
+        .faq-item {
+            background-color: #f8fafc;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .faq-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .question {
+            font-weight: 600;
+            color: #2c5b60;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+
+        .answer {
+            color: #4a5568;
+        }
+
+        .contact-section {
+            background-color: #eaf5f6;
+            border-radius: 8px;
+            padding: 30px;
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        .contact-section p {
+            margin-bottom: 20px;
+        }
+
+        .contact-button {
+            display: inline-block;
+            background-color: #47949e;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+        }
+
+        .contact-button:hover {
+            background-color: #37767e;
+        }
+
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            color: #718096;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #47949e;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: #2c5b60;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav class="lang-switcher">
+            <a href="../">English</a> |
+            <a href="../de/">Deutsch</a> |
+            <span>Español</span> |
+            <a href="../fr/">Français</a> |
+            <a href="../zh/">中文</a> |
+            <a href="../ko/">한국어</a> |
+            <a href="../ja/">日本語</a>
+        </nav>
+
+        <header>
+            <h1>Ayuda de Anonymize Faces</h1>
+            <p class="subtitle">Consulta las preguntas frecuentes o envíanos un correo</p>
+        </header>
+
+        <h2>Preguntas frecuentes</h2>
+
+        <div class="faq-container">
+
+            <div class="faq-item">
+                <p class="question">¿Anonymize Faces sube mis fotos o videos a algún sitio?</p>
+                <p class="answer">No. Toda la detección de caras y la anonimización se realizan en tu dispositivo: nunca se envía nada, ni a nosotros ni a terceros. Consulta nuestra <a href="privacy_policy">Política de privacidad</a> para conocer todos los detalles.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="question">¿Se modificarán o eliminarán mis fotos originales?</p>
+                <p class="answer">No. Tus originales nunca se modifican. Las copias anonimizadas se guardan en un álbum aparte de tu fototeca, llamado “Anonymized”, así que tus fotos y videos originales se quedan tal como estaban.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="question">La app no ha detectado una cara. ¿Cómo lo soluciono?</p>
+                <p class="answer">En la pantalla de revisión puedes dibujar a mano un recuadro alrededor de cualquier cosa que la detección automática haya pasado por alto (una cara o cualquier otra cosa que quieras cubrir) y se anonimizará con el mismo estilo que el resto.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="question">Un resultado de “Cara realista” se ve raro o con defectos. ¿Algo falla?</p>
+                <p class="answer">No necesariamente. La calidad de la generación con IA en el dispositivo depende del tamaño de la cara original en tu foto y de lo bien que se vea. Después del procesamiento puedes volver a generar cualquier cara por separado: tócala y elige intentarlo de nuevo, sin cargo adicional y tantas veces como quieras.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="question">¿Por qué no puedo usar “Cara realista” en videos?</p>
+                <p class="answer">Por ahora, los videos se anonimizan únicamente con los estilos de pixelado. La generación de caras con IA trabaja fotograma a fotograma, sin tener en cuenta los fotogramas vecinos, lo que provocaría un parpadeo visible en el video. Además, hoy es demasiado lenta para procesar video en el dispositivo.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="question">¿Cómo desbloqueo las funciones Pro (“Cara realista”, anonimización de video, metadatos personalizados, historial)?</p>
+                <p class="answer">Pro está disponible como suscripción mensual o anual con renovación automática, que se compra desde la propia app. Consulta nuestros <a href="terms_of_service">Términos de uso</a> para conocer todas las condiciones de la suscripción.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="question">¿Cómo cancelo mi suscripción?</p>
+                <p class="answer">Las suscripciones se gestionan por completo desde tu cuenta de Apple, no dentro de la app. En tu iPhone, abre Ajustes (o Configuración) → tu nombre en la parte superior → Suscripciones, busca Anonymize Faces y cancélala allí.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="question">¿La app elimina la ubicación y otros metadatos de mis fotos?</p>
+                <p class="answer">Sí. De forma predeterminada, la ubicación, la fecha y hora y los metadatos del dispositivo se eliminan de todas las copias anonimizadas. Con Pro puedes optar por escribir en su lugar una ubicación personalizada, una fecha personalizada o ambas, en Ajustes.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="question">No sé si me va a gustar. ¿Puedo probar Pro antes de suscribirme?</p>
+                <p class="answer">Comprueba en la app si hay una oferta introductoria vigente para el plan anual. Si tienes preguntas antes de suscribirte, ¡envíanos un correo!</p>
+            </div>
+
+        </div>
+
+        <div class="contact-section">
+            <h2>¿Tienes más preguntas?</h2>
+            <p>Intentamos responder a los correos el mismo día, pero no siempre es posible (en parte por las zonas horarias).</p>
+            <a href="mailto:garazraz@outlook.com?subject=[Anonymize Faces] &lt;Asunto&gt;" class="contact-button">Escríbenos</a>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Anonymize Faces. Todos los derechos reservados.</p>
+            <p><a href="privacy_policy">Política de privacidad</a> · <a href="terms_of_service">Términos de uso</a></p>
+        </footer>
+    </div>
+</body>
+</html>

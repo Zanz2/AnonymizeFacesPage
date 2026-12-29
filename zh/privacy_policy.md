@@ -1,4 +1,4 @@
-[English](../privacy_policy) | [Deutsch](../de/privacy_policy) | **中文** | [한국어](../ko/privacy_policy) | [日本語](../ja/privacy_policy)
+[English](../privacy_policy) | [Deutsch](../de/privacy_policy) | [Español](../es/privacy_policy) | [Français](../fr/privacy_policy) | **中文** | [한국어](../ko/privacy_policy) | [日本語](../ja/privacy_policy)
 
 # Anonymize Faces 隐私政策
 

@@ -1,4 +1,4 @@
-[English](../terms_of_service) | [Deutsch](../de/terms_of_service) | **中文** | [한국어](../ko/terms_of_service) | [日本語](../ja/terms_of_service)
+[English](../terms_of_service) | [Deutsch](../de/terms_of_service) | [Español](../es/terms_of_service) | [Français](../fr/terms_of_service) | **中文** | [한국어](../ko/terms_of_service) | [日本語](../ja/terms_of_service)
 
 # Anonymize Faces 使用条款
 
@@ -14,7 +14,7 @@ Anonymize Faces 让您可以对所选照片和视频中的人脸（以及目前�
 
 ## 许可
 
-在您遵守本条款的前提下，我们授予您一项有限的、非独占的、不可转让的、可撤销的许可，允许您在自己拥有或控制的 Apple 设备上使用本应用，仅限个人非商业用途，并同时受 Apple [授权应用程序最终用户许可协议](https://www.apple.com/legal/internal/terms/site/itunes/dev/stdeula/)的约束，该协议同样适用于您对本应用的使用。
+在您遵守本条款的前提下，我们授予您一项有限的、非独占的、不可转让的、可撤销的许可，允许您在自己拥有或控制的 Apple 设备上使用本应用，仅限个人非商业用途，并同时受 Apple [授权应用程序最终用户许可协议](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)的约束，该协议同样适用于您对本应用的使用。
 
 ## 您的内容
 

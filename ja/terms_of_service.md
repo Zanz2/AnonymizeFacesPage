@@ -1,4 +1,4 @@
-[English](../terms_of_service) | [Deutsch](../de/terms_of_service) | [中文](../zh/terms_of_service) | [한국어](../ko/terms_of_service) | **日本語**
+[English](../terms_of_service) | [Deutsch](../de/terms_of_service) | [Español](../es/terms_of_service) | [Français](../fr/terms_of_service) | [中文](../zh/terms_of_service) | [한국어](../ko/terms_of_service) | **日本語**
 
 # Anonymize Faces 利用規約
 
@@ -14,7 +14,7 @@ Anonymize Faces は、お客様が選択した写真や動画に写る顔（現�
 
 ## ライセンス
 
-本規約に従い、当方はお客様が所有または管理するApple製端末上で本アプリを利用するための、限定的、非独占的、譲渡不可能かつ取消可能なライセンスをお客様に付与します。これはお客様個人の非商業目的での利用に限られ、Appleの[ライセンス供与されたアプリケーションのエンドユーザー使用許諾契約（EULA）](https://www.apple.com/legal/internal/terms/site/itunes/dev/stdeula/)が併せて適用されます。
+本規約に従い、当方はお客様が所有または管理するApple製端末上で本アプリを利用するための、限定的、非独占的、譲渡不可能かつ取消可能なライセンスをお客様に付与します。これはお客様個人の非商業目的での利用に限られ、Appleの[ライセンス供与されたアプリケーションのエンドユーザー使用許諾契約（EULA）](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)が併せて適用されます。
 
 ## お客様のコンテンツ
 

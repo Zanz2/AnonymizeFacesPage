@@ -1,4 +1,4 @@
-**English** | [Deutsch](de/terms_of_service) | [中文](zh/terms_of_service) | [한국어](ko/terms_of_service) | [日本語](ja/terms_of_service)
+**English** | [Deutsch](de/terms_of_service) | [Español](es/terms_of_service) | [Français](fr/terms_of_service) | [中文](zh/terms_of_service) | [한국어](ko/terms_of_service) | [日本語](ja/terms_of_service)
 
 # Terms of Use for Anonymize Faces
 
@@ -14,7 +14,7 @@ Anonymize Faces lets you anonymize faces (and, in features not currently enabled
 
 ## License
 
-Subject to these Terms, we grant you a limited, non-exclusive, non-transferable, revocable license to use the App on Apple devices you own or control, solely for your personal, non-commercial use, in accordance with Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internal/terms/site/itunes/dev/stdeula/), which also applies to your use of the App.
+Subject to these Terms, we grant you a limited, non-exclusive, non-transferable, revocable license to use the App on Apple devices you own or control, solely for your personal, non-commercial use, in accordance with Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/), which also applies to your use of the App.
 
 ## Your Content
 
