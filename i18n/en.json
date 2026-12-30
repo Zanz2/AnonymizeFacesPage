@@ -1,0 +1,194 @@
+{
+ "html": "en",
+ "label": "English",
+ "features": "Features",
+ "styles": "Styles",
+ "pro": "Free & Pro",
+ "faq": "FAQ",
+ "language": "Language",
+ "skip": "Skip to content",
+ "main": "Main",
+ "footer": "Footer",
+ "desc": "Blur, pixelate or replace faces in photos with realistic new ones, using AI on your iPhone or iPad. Nothing is uploaded and your originals are never changed.",
+ "tag": "New faces",
+ "eyebrow": "For iPhone and iPad",
+ "lead": "Anonymize Faces finds the faces in your photos and replaces them with realistic new ones, or covers them with a mosaic or blur. All on your device.",
+ "store": "View on the App Store",
+ "how": "See how it works",
+ "trust": [
+  "No upload",
+  "No account",
+  "Originals never changed"
+ ],
+ "slider": "Drag to compare the original with the result",
+ "chipb": "Made on this iPhone",
+ "chipbs": "No upload, no cloud",
+ "fk": "Features",
+ "ft": "Protect people, keep the photo.",
+ "fs": "Most face-blur apps only blur. This one can also put a new face in place of the old one.",
+ "cards": [
+  [
+   "sparkle",
+   "Realistic Face",
+   "AI on your device creates a new, natural-looking face in place of the original, so the photo still reads as a real photo."
+  ],
+  [
+   "grid",
+   "Pixelate Face",
+   "Mosaic, blur, solid block, eyes bar or silhouette. Every face gets its own full-strength coverage, alone or in a crowd."
+  ],
+  [
+   "draw",
+   "Cover anything",
+   "Draw a box by hand around a missed face, a license plate, an ID card, a document or a screen."
+  ],
+  [
+   "video",
+   "Video, voice included",
+   "Cover faces in video with mosaic, blur or a solid block, and distort the voice if you like. Part of Pro."
+  ],
+  [
+   "pin",
+   "Location and date removed",
+   "Location, time and device details are stripped from every anonymized copy by default."
+  ],
+  [
+   "lock",
+   "Nothing is uploaded",
+   "No account and no cloud. Your photos and videos are processed on your device, and copies go to their own album."
+  ]
+ ],
+ "gt": "Blur, mosaic,<br><span class=\"grad-text\">or a bar over the eyes.</span>",
+ "gs": "Choose the look that fits the photo.",
+ "sk": "How it works",
+ "st": "Three steps to a safer photo.",
+ "steps": [
+  [
+   "Pick",
+   "Choose photos or a video. The app only sees what you select."
+  ],
+  [
+   "Review",
+   "Every face it finds is selected. Tap one to leave it uncovered, and draw a box around anything it missed."
+  ],
+  [
+   "Save",
+   "Compare before and after, then save the copy to the “Anonymized” album. Your original stays as it was."
+  ]
+ ],
+ "bk": "Private by design",
+ "bt": "Your photos stay with you.",
+ "bx": "For journalists protecting sources, protesters, parents, and anyone sharing photos with other people in them.",
+ "bl": "Read the Privacy Policy",
+ "points": [
+  "Finding and anonymizing faces happens entirely on your device.",
+  "No analytics, no ads, no tracking and no crash reporting.",
+  "Detection isn't guaranteed to catch every face, so you review every result before you save it."
+ ],
+ "pk": "Free & Pro",
+ "pt": "Start free. Go Pro when you need more.",
+ "ps": "Pixelate Face is free for photos. You can also try Realistic Face without a subscription.",
+ "free": "Free",
+ "freed": "Everything you need to cover faces in photos.",
+ "freel": [
+  "All five Pixelate Face styles for photos",
+  "Hand-drawn regions",
+  "Location and date removed",
+  "2 free Realistic Face photos"
+ ],
+ "prod": "Monthly or yearly",
+ "prop": "For realistic faces, video and more control.",
+ "prol": [
+  "Realistic Face without the free limit",
+  "Video anonymization with optional voice distortion",
+  "Your own location and date instead of removing them",
+  "History of your anonymized photos"
+ ],
+ "note": "Prices are shown in your currency in the app before you buy. Payment, renewal and cancellation are handled by Apple.",
+ "newfaq": [
+  [
+   "Is Anonymize Faces free?",
+   "Pixelate Face is free for photos, with all its styles. You can also use Realistic Face on 2 photos for free, without a subscription. After that, Realistic Face is part of Anonymize Faces Pro, along with video, custom location and date, and history."
+  ],
+  [
+   "Which devices does it run on?",
+   "iPhone and iPad with iOS 26 or iPadOS 26 or later. Realistic Face downloads its AI model from Apple the first time it's needed; your photos stay on your device."
+  ],
+  [
+   "I already subscribed. How do I get Pro on a new device?",
+   "Tap <strong>Restore Purchases</strong> in the app's Settings while signed in with the same Apple Account."
+  ]
+ ],
+ "toc": "On this page",
+ "tagline": "Anonymize faces in photos and videos, on your iPhone and iPad.",
+ "styles_labels": [
+  "Mosaic",
+  "Blur",
+  "Eyes Bar",
+  "Realistic Face"
+ ],
+ "app": {
+  "hint": "Drag to compare. Your original was not changed.",
+  "original": "Original",
+  "result": "Result",
+  "save": "Save to “Anonymized”",
+  "over": "Start Over",
+  "caution": "Detection isn't guaranteed to catch every face — review the result carefully before saving."
+ },
+ "headline": [
+  "Same photo.",
+  "Different people."
+ ],
+ "support": {
+  "title": "Anonymize Faces Support",
+  "subtitles": [
+   "Find answers to frequently asked questions or send us an email"
+  ],
+  "faq_heading": "Frequently Asked Questions",
+  "faq": [
+   [
+    "Does Anonymize Faces upload my photos or videos anywhere?",
+    "No. All face detection and anonymization happens entirely on your device — nothing is ever uploaded to us or to any third party. See our <a href=\"privacy_policy\">Privacy Policy</a> for full detail."
+   ],
+   [
+    "Will this change or delete my original photos?",
+    "No. Your originals are never modified. Anonymized copies are saved to a separate \"Anonymized\" album in your Photos library, so your original photos and videos stay exactly as they were."
+   ],
+   [
+    "The app missed a face — how do I fix that?",
+    "On the review screen, you can draw a box by hand around anything the automatic detection missed (a face, or anything else you'd like covered), and it will be anonymized using the same style as everything else."
+   ],
+   [
+    "A Realistic Face result looks odd or glitchy — is something broken?",
+    "Not necessarily. On-device AI generation quality depends on how large and clearly visible the original face is in your photo. You can regenerate any individual face after processing — tap it and choose to try again, at no extra cost, as many times as you like."
+   ],
+   [
+    "Why can't I use Realistic Face or the other Pro features on video?",
+    "Video anonymization currently uses pixelation only. AI face generation works frame-by-frame with no awareness of neighboring frames, which would cause visible flickering on video, and is also too slow to run at video frame rates on-device today."
+   ],
+   [
+    "How do I unlock Pro features (Realistic Face, video anonymization, custom metadata, history)?",
+    "Pro is available as a monthly or annual auto-renewing subscription, purchasable from within the app. See our <a href=\"terms_of_service\">Terms of Use</a> for full subscription terms."
+   ],
+   [
+    "How do I cancel my subscription?",
+    "Subscriptions are managed entirely through your Apple ID, not within the app itself. Go to your iPhone's Settings app → your name at the top → Subscriptions, find Anonymize Faces, and cancel there."
+   ],
+   [
+    "Does the app remove location and other metadata from my photos?",
+    "Yes, by default location, timestamp, and device metadata are stripped from every anonymized copy. Pro subscribers can optionally choose to write their own custom location and/or date instead, in Settings."
+   ],
+   [
+    "I'm not sure if I'll like it — can I try Pro before subscribing?",
+    "Check the app for a current introductory offer on the annual plan. If you have questions before subscribing, send us an email!"
+   ]
+  ],
+  "contact_title": "Still Have Questions?",
+  "contact_text": "We try to respond to emails the same day, but this is sometimes not possible (in part due to timezones).",
+  "contact_button": "Contact us",
+  "mail_subject": "[Anonymize Faces] <Your subject>",
+  "copyright": "© 2026 Anonymize Faces. All rights reserved.",
+  "privacy": "Privacy Policy",
+  "terms": "Terms of Use"
+ }
+}

@@ -18,3 +18,7 @@ _site/
 Gemfile.lock
 
 .DS_Store
+
+# Local build and screenshot helpers
+tools/
+__pycache__/

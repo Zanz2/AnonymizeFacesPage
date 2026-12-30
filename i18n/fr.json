@@ -1,0 +1,194 @@
+{
+ "html": "fr",
+ "label": "Français",
+ "features": "Fonctions",
+ "styles": "Styles",
+ "pro": "Gratuit et Pro",
+ "faq": "FAQ",
+ "language": "Langue",
+ "skip": "Aller au contenu",
+ "main": "Principal",
+ "footer": "Pied de page",
+ "desc": "Floutez ou pixelisez les visages de vos photos, ou remplacez-les par de nouveaux visages réalistes grâce à l’IA, sur iPhone et iPad. Rien n’est envoyé, vos originaux restent intacts.",
+ "tag": "Nouveaux visages",
+ "eyebrow": "Pour iPhone et iPad",
+ "lead": "Anonymize Faces détecte les visages sur vos photos et les remplace par de nouveaux visages réalistes, ou les masque avec une mosaïque ou un flou. Tout se passe sur votre appareil.",
+ "store": "Voir dans l’App Store",
+ "how": "Comment ça marche",
+ "trust": [
+  "Aucun envoi",
+  "Aucun compte",
+  "Originaux intacts"
+ ],
+ "slider": "Faites glisser pour comparer l’original et le résultat",
+ "chipb": "Créé sur cet iPhone",
+ "chipbs": "Aucun envoi, aucun cloud",
+ "fk": "Fonctions",
+ "ft": "Protégez les personnes, gardez la photo.",
+ "fs": "La plupart des apps de floutage ne font que flouter. Celle-ci peut aussi mettre un nouveau visage à la place de l’ancien.",
+ "cards": [
+  [
+   "sparkle",
+   "Visage réaliste",
+   "L’IA sur votre appareil crée un nouveau visage naturel à la place de l’original : la photo ressemble toujours à une vraie photo."
+  ],
+  [
+   "grid",
+   "Visage pixelisé",
+   "Mosaïque, flou, bloc opaque, bandeau sur les yeux ou silhouette. Chaque visage est masqué individuellement et à pleine intensité, seul ou en groupe."
+  ],
+  [
+   "draw",
+   "Masquez ce que vous voulez",
+   "Tracez à la main un cadre autour d’un visage non détecté, d’une plaque d’immatriculation, d’une pièce d’identité, d’un document ou d’un écran."
+  ],
+  [
+   "video",
+   "La vidéo, voix comprise",
+   "Masquez les visages en vidéo avec une mosaïque, un flou ou un bloc opaque et, si vous le souhaitez, déformez la voix. Inclus dans Pro."
+  ],
+  [
+   "pin",
+   "Position et date supprimées",
+   "La position, l’horodatage et les informations sur l’appareil sont supprimés par défaut de chaque copie anonymisée."
+  ],
+  [
+   "lock",
+   "Rien n’est envoyé",
+   "Aucun compte, aucun cloud. Vos photos et vidéos sont traitées sur votre appareil et les copies vont dans leur propre album."
+  ]
+ ],
+ "gt": "Flou, mosaïque<br><span class=\"grad-text\">ou bandeau noir.</span>",
+ "gs": "Choisissez le style qui convient à la photo.",
+ "sk": "Comment ça marche",
+ "st": "Trois étapes pour une photo plus sûre.",
+ "steps": [
+  [
+   "Choisissez",
+   "Sélectionnez des photos ou une vidéo. L’app ne voit que ce que vous sélectionnez."
+  ],
+  [
+   "Vérifiez",
+   "Tous les visages détectés sont sélectionnés. Touchez un visage pour ne pas le masquer et tracez un cadre autour de tout ce qui n’a pas été détecté."
+  ],
+  [
+   "Enregistrez",
+   "Comparez avant et après, puis enregistrez la copie dans l’album « Anonymized ». Votre original reste tel quel."
+  ]
+ ],
+ "bk": "Confidentialité intégrée",
+ "bt": "Vos photos restent chez vous.",
+ "bx": "Pour les journalistes qui protègent leurs sources, les manifestants, les parents et toute personne qui partage des photos où figurent d’autres personnes.",
+ "bl": "Lire la Politique de confidentialité",
+ "points": [
+  "La détection et l’anonymisation des visages se font entièrement sur votre appareil.",
+  "Aucune analyse d’usage, aucune publicité, aucun suivi, aucun rapport de plantage.",
+  "La détection de tous les visages n’est pas garantie : vous vérifiez donc chaque résultat avant de l’enregistrer."
+ ],
+ "pk": "Gratuit et Pro",
+ "pt": "Commencez gratuitement. Passez à Pro au besoin.",
+ "ps": "« Visage pixelisé » est gratuit pour les photos. Vous pouvez aussi essayer « Visage réaliste » sans abonnement.",
+ "free": "Gratuit",
+ "freed": "Tout pour masquer les visages sur vos photos.",
+ "freel": [
+  "Les cinq styles de « Visage pixelisé » pour les photos",
+  "Zones tracées à la main",
+  "Position et date supprimées",
+  "2 photos gratuites avec « Visage réaliste »"
+ ],
+ "prod": "Mensuel ou annuel",
+ "prop": "Pour les visages réalistes, la vidéo et plus de contrôle.",
+ "prol": [
+  "« Visage réaliste » sans la limite gratuite",
+  "Anonymisation de vidéos, avec distorsion de la voix en option",
+  "Position et date de votre choix au lieu de leur suppression",
+  "Historique de vos photos anonymisées"
+ ],
+ "note": "Les prix s’affichent dans votre devise dans l’app avant l’achat. Le paiement, le renouvellement et la résiliation sont gérés par Apple.",
+ "newfaq": [
+  [
+   "Anonymize Faces est-elle gratuite ?",
+   "« Visage pixelisé » est gratuit pour les photos, avec tous ses styles. Vous pouvez aussi utiliser « Visage réaliste » gratuitement sur 2 photos, sans abonnement. Ensuite, cette fonction fait partie d’Anonymize Faces Pro, tout comme la vidéo, la position et la date personnalisées et l’historique."
+  ],
+  [
+   "Sur quels appareils l’app fonctionne-t-elle ?",
+   "Sur iPhone et iPad avec iOS 26 ou iPadOS 26, ou version ultérieure. « Visage réaliste » télécharge son modèle d’IA auprès d’Apple à la première utilisation ; vos photos restent sur votre appareil."
+  ],
+  [
+   "Je suis déjà abonné(e). Comment retrouver Pro sur un nouvel appareil ?",
+   "Touchez <strong>Restaurer les achats</strong> dans les réglages de l’app en étant connecté(e) au même compte Apple."
+  ]
+ ],
+ "toc": "Sur cette page",
+ "tagline": "Anonymisez les visages de vos photos et vidéos, sur iPhone et iPad.",
+ "styles_labels": [
+  "Mosaïque",
+  "Flou",
+  "Bandeau yeux",
+  "Visage réaliste"
+ ],
+ "app": {
+  "hint": "Faites glisser pour comparer. Votre original n’a pas été modifié.",
+  "original": "Original",
+  "result": "Résultat",
+  "save": "Enregistrer dans « Anonymized »",
+  "over": "Recommencer",
+  "caution": "La détection de tous les visages n’est pas garantie. Vérifiez attentivement le résultat avant d’enregistrer."
+ },
+ "headline": [
+  "Même photo.",
+  "D’autres personnes."
+ ],
+ "support": {
+  "title": "Assistance Anonymize Faces",
+  "subtitles": [
+   "Consultez les questions fréquentes ou envoyez-nous un e-mail"
+  ],
+  "faq_heading": "Questions fréquentes",
+  "faq": [
+   [
+    "Anonymize Faces envoie-t-elle mes photos ou vidéos en ligne ?",
+    "Non. La détection des visages et l’anonymisation se font entièrement sur votre appareil : rien n’est jamais envoyé, ni à nous ni à un tiers. Consultez notre <a href=\"privacy_policy\">Politique de confidentialité</a> pour tous les détails."
+   ],
+   [
+    "Mes photos originales seront-elles modifiées ou supprimées ?",
+    "Non. Vos originaux ne sont jamais modifiés. Les copies anonymisées sont enregistrées dans un album séparé de votre photothèque, « Anonymized ». Vos photos et vidéos originales restent donc exactement telles quelles."
+   ],
+   [
+    "L’app n’a pas détecté un visage. Que faire ?",
+    "Sur l’écran de vérification, vous pouvez tracer à la main un cadre autour de tout ce que la détection automatique a manqué (un visage ou tout autre élément à masquer). Il sera anonymisé avec le même style que le reste."
+   ],
+   [
+    "Un résultat de « Visage réaliste » paraît étrange ou défectueux. Est-ce un bug ?",
+    "Pas forcément. La qualité de la génération par IA sur l’appareil dépend de la taille et de la netteté du visage d’origine sur votre photo. Après le traitement, vous pouvez régénérer chaque visage individuellement : touchez-le et choisissez de réessayer, sans frais supplémentaires et autant de fois que vous le souhaitez."
+   ],
+   [
+    "Pourquoi « Visage réaliste » n’est-il pas disponible pour les vidéos ?",
+    "Pour l’instant, les vidéos sont anonymisées uniquement avec les styles de pixelisation. La génération de visages par IA traite chaque image séparément, sans tenir compte des images voisines, ce qui provoquerait un scintillement visible. Elle est aussi encore trop lente pour traiter de la vidéo sur l’appareil."
+   ],
+   [
+    "Comment débloquer les fonctionnalités Pro (« Visage réaliste », anonymisation de vidéos, métadonnées personnalisées, historique) ?",
+    "Pro est proposé sous forme d’abonnement mensuel ou annuel à renouvellement automatique, à souscrire directement dans l’app. Consultez nos <a href=\"terms_of_service\">Conditions d’utilisation</a> pour connaître toutes les conditions de l’abonnement."
+   ],
+   [
+    "Comment résilier mon abonnement ?",
+    "Les abonnements se gèrent entièrement depuis votre compte Apple, et non dans l’app. Sur votre iPhone, ouvrez Réglages → votre nom en haut de l’écran → Abonnements, sélectionnez Anonymize Faces, puis résiliez l’abonnement."
+   ],
+   [
+    "L’app supprime-t-elle la position et les autres métadonnées de mes photos ?",
+    "Oui. Par défaut, la position, l’horodatage et les métadonnées de l’appareil sont supprimés de chaque copie anonymisée. Avec Pro, vous pouvez choisir d’inscrire à la place une position et/ou une date personnalisées, dans Réglages."
+   ],
+   [
+    "J’hésite encore. Puis-je essayer Pro avant de m’abonner ?",
+    "Vérifiez dans l’app si une offre de bienvenue est en cours sur la formule annuelle. Si vous avez des questions avant de vous abonner, envoyez-nous un e-mail !"
+   ]
+  ],
+  "contact_title": "Vous avez d’autres questions ?",
+  "contact_text": "Nous essayons de répondre aux e-mails le jour même, mais ce n’est pas toujours possible (notamment en raison des fuseaux horaires).",
+  "contact_button": "Nous écrire",
+  "mail_subject": "[Anonymize Faces] <Objet>",
+  "copyright": "© 2026 Anonymize Faces. Tous droits réservés.",
+  "privacy": "Politique de confidentialité",
+  "terms": "Conditions d’utilisation"
+ }
+}

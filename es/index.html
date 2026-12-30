@@ -1,232 +1,170 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ayuda de Anonymize Faces</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            background-color: #f0f7f8;
-            color: #333;
-            padding: 20px;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            background-color: white;
-            border-radius: 12px;
-            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-            padding: 40px;
-        }
-
-        .lang-switcher {
-            text-align: center;
-            margin-bottom: 20px;
-            font-size: 0.95rem;
-        }
-
-        .lang-switcher a {
-            color: #47949e;
-            text-decoration: none;
-            margin: 0 6px;
-        }
-
-        .lang-switcher a:hover {
-            text-decoration: underline;
-        }
-
-        .lang-switcher span {
-            margin: 0 6px;
-            color: #2c5b60;
-            font-weight: 600;
-        }
-
-        header {
-            text-align: center;
-            margin-bottom: 40px;
-        }
-
-        h1 {
-            color: #2c5b60;
-            font-size: 2.5rem;
-            margin-bottom: 10px;
-        }
-
-        .subtitle {
-            color: #718096;
-            font-size: 1.1rem;
-        }
-
-        h2 {
-            color: #2c5b60;
-            font-size: 1.8rem;
-            margin: 30px 0 20px;
-            padding-bottom: 10px;
-            border-bottom: 2px solid #e2e8f0;
-        }
-
-        .faq-container {
-            display: grid;
-            gap: 20px;
-        }
-
-        .faq-item {
-            background-color: #f8fafc;
-            border-radius: 8px;
-            padding: 20px;
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .faq-item:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-        }
-
-        .question {
-            font-weight: 600;
-            color: #2c5b60;
-            font-size: 1.1rem;
-            margin-bottom: 10px;
-        }
-
-        .answer {
-            color: #4a5568;
-        }
-
-        .contact-section {
-            background-color: #eaf5f6;
-            border-radius: 8px;
-            padding: 30px;
-            margin-top: 40px;
-            text-align: center;
-        }
-
-        .contact-section p {
-            margin-bottom: 20px;
-        }
-
-        .contact-button {
-            display: inline-block;
-            background-color: #47949e;
-            color: white;
-            padding: 12px 25px;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: 600;
-            transition: background-color 0.3s ease;
-        }
-
-        .contact-button:hover {
-            background-color: #37767e;
-        }
-
-        footer {
-            margin-top: 50px;
-            text-align: center;
-            color: #718096;
-            font-size: 0.9rem;
-        }
-
-        footer a {
-            color: #47949e;
-            text-decoration: none;
-            transition: color 0.3s ease;
-        }
-
-        footer a:hover {
-            color: #2c5b60;
-            text-decoration: underline;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Anonymize Faces — La misma foto. Otras personas.</title>
+  <meta name="description" content="Difumina, pixela o reemplaza caras en tus fotos por otras realistas con IA en tu iPhone o iPad. No se sube nada y tus originales nunca se modifican.">
+  <meta name="theme-color" content="#f4f9fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#071316" media="(prefers-color-scheme: dark)">
+  <meta name="apple-itunes-app" content="app-id=6799607670">
+  <meta property="og:title" content="Anonymize Faces — La misma foto. Otras personas.">
+  <meta property="og:description" content="Difumina, pixela o reemplaza caras en tus fotos por otras realistas con IA en tu iPhone o iPad. No se sube nada y tus originales nunca se modifican.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://zanz2.github.io/AnonymizeFacesPage/es/">
+  <meta property="og:image" content="https://zanz2.github.io/AnonymizeFacesPage/assets/icon-512.png">
+  <link rel="canonical" href="https://zanz2.github.io/AnonymizeFacesPage/es/">
+  <link rel="alternate" hreflang="en" href="https://zanz2.github.io/AnonymizeFacesPage/">
+  <link rel="alternate" hreflang="de" href="https://zanz2.github.io/AnonymizeFacesPage/de/">
+  <link rel="alternate" hreflang="es" href="https://zanz2.github.io/AnonymizeFacesPage/es/">
+  <link rel="alternate" hreflang="fr" href="https://zanz2.github.io/AnonymizeFacesPage/fr/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://zanz2.github.io/AnonymizeFacesPage/zh/">
+  <link rel="alternate" hreflang="ko" href="https://zanz2.github.io/AnonymizeFacesPage/ko/">
+  <link rel="alternate" hreflang="ja" href="https://zanz2.github.io/AnonymizeFacesPage/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://zanz2.github.io/AnonymizeFacesPage/">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-    <div class="container">
-        <nav class="lang-switcher">
-            <a href="../">English</a> |
-            <a href="../de/">Deutsch</a> |
-            <span>Español</span> |
-            <a href="../fr/">Français</a> |
-            <a href="../zh/">中文</a> |
-            <a href="../ko/">한국어</a> |
-            <a href="../ja/">日本語</a>
-        </nav>
-
-        <header>
-            <h1>Ayuda de Anonymize Faces</h1>
-            <p class="subtitle">Consulta las preguntas frecuentes o envíanos un correo</p>
-        </header>
-
-        <h2>Preguntas frecuentes</h2>
-
-        <div class="faq-container">
-
-            <div class="faq-item">
-                <p class="question">¿Anonymize Faces sube mis fotos o videos a algún sitio?</p>
-                <p class="answer">No. Toda la detección de caras y la anonimización se realizan en tu dispositivo: nunca se envía nada, ni a nosotros ni a terceros. Consulta nuestra <a href="privacy_policy">Política de privacidad</a> para conocer todos los detalles.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="question">¿Se modificarán o eliminarán mis fotos originales?</p>
-                <p class="answer">No. Tus originales nunca se modifican. Las copias anonimizadas se guardan en un álbum aparte de tu fototeca, llamado “Anonymized”, así que tus fotos y videos originales se quedan tal como estaban.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="question">La app no ha detectado una cara. ¿Cómo lo soluciono?</p>
-                <p class="answer">En la pantalla de revisión puedes dibujar a mano un recuadro alrededor de cualquier cosa que la detección automática haya pasado por alto (una cara o cualquier otra cosa que quieras cubrir) y se anonimizará con el mismo estilo que el resto.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="question">Un resultado de “Cara realista” se ve raro o con defectos. ¿Algo falla?</p>
-                <p class="answer">No necesariamente. La calidad de la generación con IA en el dispositivo depende del tamaño de la cara original en tu foto y de lo bien que se vea. Después del procesamiento puedes volver a generar cualquier cara por separado: tócala y elige intentarlo de nuevo, sin cargo adicional y tantas veces como quieras.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="question">¿Por qué no puedo usar “Cara realista” en videos?</p>
-                <p class="answer">Por ahora, los videos se anonimizan únicamente con los estilos de pixelado. La generación de caras con IA trabaja fotograma a fotograma, sin tener en cuenta los fotogramas vecinos, lo que provocaría un parpadeo visible en el video. Además, hoy es demasiado lenta para procesar video en el dispositivo.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="question">¿Cómo desbloqueo las funciones Pro (“Cara realista”, anonimización de video, metadatos personalizados, historial)?</p>
-                <p class="answer">Pro está disponible como suscripción mensual o anual con renovación automática, que se compra desde la propia app. Consulta nuestros <a href="terms_of_service">Términos de uso</a> para conocer todas las condiciones de la suscripción.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="question">¿Cómo cancelo mi suscripción?</p>
-                <p class="answer">Las suscripciones se gestionan por completo desde tu cuenta de Apple, no dentro de la app. En tu iPhone, abre Ajustes (o Configuración) → tu nombre en la parte superior → Suscripciones, busca Anonymize Faces y cancélala allí.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="question">¿La app elimina la ubicación y otros metadatos de mis fotos?</p>
-                <p class="answer">Sí. De forma predeterminada, la ubicación, la fecha y hora y los metadatos del dispositivo se eliminan de todas las copias anonimizadas. Con Pro puedes optar por escribir en su lugar una ubicación personalizada, una fecha personalizada o ambas, en Ajustes.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="question">No sé si me va a gustar. ¿Puedo probar Pro antes de suscribirme?</p>
-                <p class="answer">Comprueba en la app si hay una oferta introductoria vigente para el plan anual. Si tienes preguntas antes de suscribirte, ¡envíanos un correo!</p>
-            </div>
-
-        </div>
-
-        <div class="contact-section">
-            <h2>¿Tienes más preguntas?</h2>
-            <p>Intentamos responder a los correos el mismo día, pero no siempre es posible (en parte por las zonas horarias).</p>
-            <a href="mailto:garazraz@outlook.com?subject=[Anonymize Faces] &lt;Asunto&gt;" class="contact-button">Escríbenos</a>
-        </div>
-
-        <footer>
-            <p>&copy; 2026 Anonymize Faces. Todos los derechos reservados.</p>
-            <p><a href="privacy_policy">Política de privacidad</a> · <a href="terms_of_service">Términos de uso</a></p>
-        </footer>
+<a class="skip" href="#main">Ir al contenido</a>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html"><img src="../assets/icon-512.png" alt="" width="30" height="30"><span>Anonymize Faces</span></a>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="#features">Funciones</a>
+      <a href="#styles">Estilos</a>
+      <a href="#pro">Gratis y Pro</a>
+      <a href="#faq">Preguntas</a>
+    </nav>
+    <div class="nav-end">
+      <details class="lang"><summary aria-label="Idioma"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.6 3.5 5.4 3.5 8.5s-1.1 5.9-3.5 8.5c-2.4-2.6-3.5-5.4-3.5-8.5s1.1-5.9 3.5-8.5z"/></svg><span>Español</span></summary><div class="lang-menu"><a href="../index.html" hreflang="en" lang="en">English</a><a href="../de/index.html" hreflang="de" lang="de">Deutsch</a><a href="index.html" hreflang="es" lang="es" aria-current="true">Español</a><a href="../fr/index.html" hreflang="fr" lang="fr">Français</a><a href="../zh/index.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="../ko/index.html" hreflang="ko" lang="ko">한국어</a><a href="../ja/index.html" hreflang="ja" lang="ja">日本語</a></div></details>
+      <a class="btn btn-primary btn-small" href="mailto:garazraz@outlook.com?subject=%5BAnonymize%20Faces%5D%20%3CAsunto%3E">Escríbenos</a>
     </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow"><b>Caras nuevas</b>Para iPhone y iPad</span>
+        <h1>La misma foto.<br><span class="grad-text">Otras personas.</span></h1>
+        <p class="lead">Anonymize Faces encuentra las caras de tus fotos y las reemplaza por otras nuevas y realistas, o las cubre con un mosaico o un desenfoque. Todo en tu dispositivo.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary btn-large" href="https://apps.apple.com/app/id6799607670">Ver en el App Store</a>
+          <a class="btn btn-ghost btn-large" href="#how">Cómo funciona</a>
+        </div>
+        <ul class="trust"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>No se sube nada</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Sin cuenta</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Originales intactos</span></li></ul>
+      </div>
+      <div class="stage">
+        <div class="phone">
+          <div class="screen">
+            <div class="island"></div>
+            <div class="status" aria-hidden="true"><span>9:41</span><i></i></div>
+            <div class="app-title" aria-hidden="true">Anonymize Faces</div>
+            <p class="app-hint" aria-hidden="true">Arrastra para comparar. Tu original no se ha modificado.</p>
+            <div class="ba">
+              <img src="../assets/after.webp" alt="" width="1000" height="1000" draggable="false">
+              <img class="ba-before" src="../assets/before.webp" alt="" width="1000" height="1000" draggable="false">
+              <span class="pill pill-l">Original</span><span class="pill pill-r">Resultado</span>
+              <span class="ba-line"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg></i></span>
+              <input type="range" min="0" max="100" value="50" aria-label="Arrastra para comparar el original con el resultado">
+            </div>
+            <p class="app-caution">No se garantiza que se detecten todas las caras. Revisa bien el resultado antes de guardarlo.</p>
+            <div class="app-bar" aria-hidden="true"><b>Guardar en “Anonymized”</b><span>Empezar de nuevo</span></div>
+          </div>
+        </div>
+        <div class="chip chip-b" aria-hidden="true"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5" rx="2.2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg></span><span>Creada en este iPhone<small>Sin subir nada, sin nube</small></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head reveal"><span class="kicker">Funciones</span><h2>Protege a las personas, conserva la foto.</h2><p>La mayoría de las apps solo difuminan caras. Esta también puede poner una cara nueva en lugar de la original.</p></div>
+      <div class="bento"><article class="card reveal wide"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></div><h3>Cara realista</h3><p>La IA del dispositivo crea una cara nueva y natural en lugar de la original, así que la foto sigue pareciendo una foto de verdad.</p></article><article class="card reveal wide"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9.3 4v16M14.7 4v16M4 9.3h16M4 14.7h16"/></svg></div><h3>Cara pixelada</h3><p>Mosaico, desenfoque, bloque sólido, barra en los ojos o silueta. Cada cara se cubre por separado y con toda la intensidad, sola o en grupo.</p></article><article class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M12 8.5v7M8.5 12h7"/></svg></div><h3>Cubre lo que quieras</h3><p>Dibuja a mano un recuadro alrededor de una cara no detectada, una matrícula o placa, un documento de identidad o de otro tipo, o una pantalla.</p></article><article class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6.5" width="12.5" height="11" rx="2.4"/><path d="M15.5 11l5-3v8l-5-3"/></svg></div><h3>Video, también la voz</h3><p>Cubre caras en video con mosaico, desenfoque o bloque sólido y, si quieres, distorsiona la voz. Incluido en Pro.</p></article><article class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></div><h3>Sin ubicación ni fecha</h3><p>La ubicación, la fecha y hora y los datos del dispositivo se eliminan de cada copia anonimizada de forma predeterminada.</p></article><article class="card reveal full"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5" rx="2.2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg></div><h3>No se sube nada</h3><p>Sin cuenta y sin nube. Tus fotos y videos se procesan en tu dispositivo y las copias van a su propio álbum.</p></article></div>
+    </div>
+  </section>
+
+  <section id="styles" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head reveal"><span class="kicker">Estilos</span><h2>Desenfoque, mosaico<br><span class="grad-text">o barra en los ojos.</span></h2><p>Elige el estilo que mejor le vaya a la foto.</p></div>
+      <div class="looks"><figure class="look reveal"><img src="../assets/style-mosaic.webp" alt="" loading="lazy" width="800" height="800" style="object-position:0% 40%"><figcaption>Mosaico</figcaption></figure><figure class="look reveal"><img src="../assets/style-blur.webp" alt="" loading="lazy" width="800" height="800" style="object-position:50% 60%"><figcaption>Desenfoque</figcaption></figure><figure class="look reveal"><img src="../assets/style-eyes.webp" alt="" loading="lazy" width="800" height="800" style="object-position:50% 60%"><figcaption>Barra en ojos</figcaption></figure><figure class="look reveal"><img src="../assets/after.webp" alt="" loading="lazy" width="800" height="800" style="object-position:60% 40%"><figcaption>Cara realista</figcaption></figure></div>
+    </div>
+  </section>
+
+  <section id="how" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head reveal"><span class="kicker">Cómo funciona</span><h2>Tres pasos para una foto más segura.</h2></div>
+      <div class="steps"><div class="step reveal"><h3>Elige</h3><p>Selecciona fotos o un video. La app solo ve lo que tú eliges.</p></div><div class="step reveal"><h3>Revisa</h3><p>Todas las caras detectadas están seleccionadas. Toca una si no quieres cubrirla y dibuja un recuadro alrededor de lo que falte.</p></div><div class="step reveal"><h3>Guarda</h3><p>Compara el antes y el después y guarda la copia en el álbum “Anonymized”. Tu original se queda como estaba.</p></div></div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="band-inner reveal">
+        <div>
+          <span class="kicker" style="color:#8fdbe2">Privacidad por diseño</span>
+          <h2>Tus fotos se quedan contigo.</h2>
+          <p>Para periodistas que protegen a sus fuentes, manifestantes, familias y cualquiera que comparta fotos en las que salen otras personas.</p>
+          <a href="privacy_policy.html">Leer la Política de privacidad →</a>
+        </div>
+        <ul class="band-points"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>La detección y la anonimización de caras se realizan íntegramente en tu dispositivo.</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>Sin analíticas, sin anuncios, sin rastreo y sin informes de fallos.</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>No se garantiza que se detecten todas las caras, por eso revisas cada resultado antes de guardarlo.</span></li></ul>
+        <svg class="shield-art" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="pro">
+    <div class="wrap">
+      <div class="section-head reveal"><span class="kicker">Gratis y Pro</span><h2>Empieza gratis. Pásate a Pro si necesitas más.</h2><p>“Cara pixelada” es gratis para fotos. También puedes probar “Cara realista” sin suscripción.</p></div>
+      <div class="plans plans-2">
+        <article class="plan reveal"><h3>Anonymize Faces</h3><div class="price">Gratis</div><p class="desc">Todo lo necesario para cubrir caras en fotos.</p><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Los cinco estilos de “Cara pixelada” para fotos</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Zonas dibujadas a mano</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Ubicación y fecha eliminadas</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>2 fotos gratis con “Cara realista”</span></li></ul></article>
+        <article class="plan reveal featured"><h3>Anonymize Faces Pro</h3><div class="price">Mensual o anual</div><p class="desc">Para caras realistas, video y más control.</p><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>“Cara realista” sin el límite gratuito</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Anonimización de video con distorsión de voz opcional</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Ubicación y fecha personalizadas en lugar de eliminarlas</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Historial de tus fotos anonimizadas</span></li></ul></article>
+      </div>
+      <p class="fine">Los precios se muestran en tu moneda en la app antes de comprar. Apple gestiona el pago, la renovación y la cancelación.</p>
+    </div>
+  </section>
+
+  <section id="faq" style="padding-top:24px">
+    <div class="wrap">
+      <div class="section-head reveal"><span class="kicker">Ayuda de Anonymize Faces</span><h2>Preguntas frecuentes</h2><p>Consulta las preguntas frecuentes o envíanos un correo</p></div>
+      <div class="faq"><details class="reveal"><summary>¿Anonymize Faces es gratis?</summary><div class="a"><p>“Cara pixelada” es gratis para fotos, con todos sus estilos. También puedes usar “Cara realista” gratis en 2 fotos, sin suscripción. Después forma parte de Anonymize Faces Pro, igual que el video, la ubicación y la fecha personalizadas y el historial.</p></div></details><details class="reveal"><summary>¿Anonymize Faces sube mis fotos o videos a algún sitio?</summary><div class="a"><p>No. Toda la detección de caras y la anonimización se realizan en tu dispositivo: nunca se envía nada, ni a nosotros ni a terceros. Consulta nuestra <a href="privacy_policy.html">Política de privacidad</a> para conocer todos los detalles.</p></div></details><details class="reveal"><summary>¿Se modificarán o eliminarán mis fotos originales?</summary><div class="a"><p>No. Tus originales nunca se modifican. Las copias anonimizadas se guardan en un álbum aparte de tu fototeca, llamado “Anonymized”, así que tus fotos y videos originales se quedan tal como estaban.</p></div></details><details class="reveal"><summary>La app no ha detectado una cara. ¿Cómo lo soluciono?</summary><div class="a"><p>En la pantalla de revisión puedes dibujar a mano un recuadro alrededor de cualquier cosa que la detección automática haya pasado por alto (una cara o cualquier otra cosa que quieras cubrir) y se anonimizará con el mismo estilo que el resto.</p></div></details><details class="reveal"><summary>Un resultado de “Cara realista” se ve raro o con defectos. ¿Algo falla?</summary><div class="a"><p>No necesariamente. La calidad de la generación con IA en el dispositivo depende del tamaño de la cara original en tu foto y de lo bien que se vea. Después del procesamiento puedes volver a generar cualquier cara por separado: tócala y elige intentarlo de nuevo, sin cargo adicional y tantas veces como quieras.</p></div></details><details class="reveal"><summary>¿Por qué no puedo usar “Cara realista” en videos?</summary><div class="a"><p>Por ahora, los videos se anonimizan únicamente con los estilos de pixelado. La generación de caras con IA trabaja fotograma a fotograma, sin tener en cuenta los fotogramas vecinos, lo que provocaría un parpadeo visible en el video. Además, hoy es demasiado lenta para procesar video en el dispositivo.</p></div></details><details class="reveal"><summary>¿Cómo desbloqueo las funciones Pro (“Cara realista”, anonimización de video, metadatos personalizados, historial)?</summary><div class="a"><p>Pro está disponible como suscripción mensual o anual con renovación automática, que se compra desde la propia app. Consulta nuestros <a href="terms_of_service.html">Términos de uso</a> para conocer todas las condiciones de la suscripción.</p></div></details><details class="reveal"><summary>¿Cómo cancelo mi suscripción?</summary><div class="a"><p>Las suscripciones se gestionan por completo desde tu cuenta de Apple, no dentro de la app. En tu iPhone, abre Ajustes (o Configuración) → tu nombre en la parte superior → Suscripciones, busca Anonymize Faces y cancélala allí.</p></div></details><details class="reveal"><summary>¿La app elimina la ubicación y otros metadatos de mis fotos?</summary><div class="a"><p>Sí. De forma predeterminada, la ubicación, la fecha y hora y los metadatos del dispositivo se eliminan de todas las copias anonimizadas. Con Pro puedes optar por escribir en su lugar una ubicación personalizada, una fecha personalizada o ambas, en Ajustes.</p></div></details><details class="reveal"><summary>No sé si me va a gustar. ¿Puedo probar Pro antes de suscribirme?</summary><div class="a"><p>Comprueba en la app si hay una oferta introductoria vigente para el plan anual. Si tienes preguntas antes de suscribirte, ¡envíanos un correo!</p></div></details><details class="reveal"><summary>¿En qué dispositivos funciona?</summary><div class="a"><p>En iPhone y iPad con iOS 26 o iPadOS 26, o versiones posteriores. “Cara realista” descarga su modelo de IA desde Apple la primera vez que hace falta; tus fotos se quedan en tu dispositivo.</p></div></details><details class="reveal"><summary>Ya tengo una suscripción. ¿Cómo activo Pro en un dispositivo nuevo?</summary><div class="a"><p>Toca <strong>Restaurar compras</strong> en los ajustes de la app con la sesión iniciada en la misma cuenta de Apple.</p></div></details></div>
+    </div>
+  </section>
+
+  <section id="contact" style="padding-top:24px">
+    <div class="wrap">
+      <div class="contact-card reveal">
+        <img src="../assets/icon-512.png" alt="" width="72" height="72">
+        <h2>¿Tienes más preguntas?</h2>
+        <p>Intentamos responder a los correos el mismo día, pero no siempre es posible (en parte por las zonas horarias).</p>
+        <a class="btn btn-primary" href="mailto:garazraz@outlook.com?subject=%5BAnonymize%20Faces%5D%20%3CAsunto%3E"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="M4 7l8 6 8-6"/></svg>Escríbenos</a>
+        <small>garazraz@outlook.com</small>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="index.html"><img src="../assets/icon-512.png" alt="" width="30" height="30"><span>Anonymize Faces</span></a>
+        <p>Anonimiza caras en fotos y videos, en tu iPhone y iPad.</p>
+      </div>
+      <nav aria-label="Pie de página">
+        <a href="#faq">Preguntas</a>
+        <a href="privacy_policy.html">Política de privacidad</a>
+        <a href="terms_of_service.html">Términos de uso</a>
+        <a href="mailto:garazraz@outlook.com?subject=%5BAnonymize%20Faces%5D%20%3CAsunto%3E">Escríbenos</a>
+      </nav>
+    </div>
+    <div class="foot-langs" aria-label="Idioma"><a href="../index.html" hreflang="en" lang="en">English</a><a href="../de/index.html" hreflang="de" lang="de">Deutsch</a><a href="index.html" hreflang="es" lang="es" aria-current="true">Español</a><a href="../fr/index.html" hreflang="fr" lang="fr">Français</a><a href="../zh/index.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="../ko/index.html" hreflang="ko" lang="ko">한국어</a><a href="../ja/index.html" hreflang="ja" lang="ja">日本語</a></div>
+    <p style="margin-top:20px">© 2026 Anonymize Faces. Todos los derechos reservados.</p>
+  </div>
+</footer>
+<script src="../assets/site.js" defer></script>
 </body>
 </html>

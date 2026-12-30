@@ -1,233 +1,170 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anonymize Faces – Support</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            background-color: #f0f7f8;
-            color: #333;
-            padding: 20px;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            background-color: white;
-            border-radius: 12px;
-            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-            padding: 40px;
-        }
-
-        .lang-switcher {
-            text-align: center;
-            margin-bottom: 20px;
-            font-size: 0.95rem;
-        }
-
-        .lang-switcher a {
-            color: #47949e;
-            text-decoration: none;
-            margin: 0 6px;
-        }
-
-        .lang-switcher a:hover {
-            text-decoration: underline;
-        }
-
-        .lang-switcher span {
-            margin: 0 6px;
-            color: #2c5b60;
-            font-weight: 600;
-        }
-
-        header {
-            text-align: center;
-            margin-bottom: 40px;
-        }
-
-        h1 {
-            color: #2c5b60;
-            font-size: 2.5rem;
-            margin-bottom: 10px;
-        }
-
-        .subtitle {
-            color: #718096;
-            font-size: 1.1rem;
-        }
-
-        h2 {
-            color: #2c5b60;
-            font-size: 1.8rem;
-            margin: 30px 0 20px;
-            padding-bottom: 10px;
-            border-bottom: 2px solid #e2e8f0;
-        }
-
-        .faq-container {
-            display: grid;
-            gap: 20px;
-        }
-
-        .faq-item {
-            background-color: #f8fafc;
-            border-radius: 8px;
-            padding: 20px;
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .faq-item:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-        }
-
-        .question {
-            font-weight: 600;
-            color: #2c5b60;
-            font-size: 1.1rem;
-            margin-bottom: 10px;
-        }
-
-        .answer {
-            color: #4a5568;
-        }
-
-        .contact-section {
-            background-color: #eaf5f6;
-            border-radius: 8px;
-            padding: 30px;
-            margin-top: 40px;
-            text-align: center;
-        }
-
-        .contact-section p {
-            margin-bottom: 20px;
-        }
-
-        .contact-button {
-            display: inline-block;
-            background-color: #47949e;
-            color: white;
-            padding: 12px 25px;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: 600;
-            transition: background-color 0.3s ease;
-        }
-
-        .contact-button:hover {
-            background-color: #37767e;
-        }
-
-        footer {
-            margin-top: 50px;
-            text-align: center;
-            color: #718096;
-            font-size: 0.9rem;
-        }
-
-        footer a {
-            color: #47949e;
-            text-decoration: none;
-            transition: color 0.3s ease;
-        }
-
-        footer a:hover {
-            color: #2c5b60;
-            text-decoration: underline;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Anonymize Faces — Gleiches Foto. Andere Menschen.</title>
+  <meta name="description" content="Gesichter in Fotos verpixeln, weichzeichnen oder per KI durch realistische neue ersetzen, direkt auf iPhone und iPad. Kein Upload, Originale bleiben unverändert.">
+  <meta name="theme-color" content="#f4f9fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#071316" media="(prefers-color-scheme: dark)">
+  <meta name="apple-itunes-app" content="app-id=6799607670">
+  <meta property="og:title" content="Anonymize Faces — Gleiches Foto. Andere Menschen.">
+  <meta property="og:description" content="Gesichter in Fotos verpixeln, weichzeichnen oder per KI durch realistische neue ersetzen, direkt auf iPhone und iPad. Kein Upload, Originale bleiben unverändert.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://zanz2.github.io/AnonymizeFacesPage/de/">
+  <meta property="og:image" content="https://zanz2.github.io/AnonymizeFacesPage/assets/icon-512.png">
+  <link rel="canonical" href="https://zanz2.github.io/AnonymizeFacesPage/de/">
+  <link rel="alternate" hreflang="en" href="https://zanz2.github.io/AnonymizeFacesPage/">
+  <link rel="alternate" hreflang="de" href="https://zanz2.github.io/AnonymizeFacesPage/de/">
+  <link rel="alternate" hreflang="es" href="https://zanz2.github.io/AnonymizeFacesPage/es/">
+  <link rel="alternate" hreflang="fr" href="https://zanz2.github.io/AnonymizeFacesPage/fr/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://zanz2.github.io/AnonymizeFacesPage/zh/">
+  <link rel="alternate" hreflang="ko" href="https://zanz2.github.io/AnonymizeFacesPage/ko/">
+  <link rel="alternate" hreflang="ja" href="https://zanz2.github.io/AnonymizeFacesPage/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://zanz2.github.io/AnonymizeFacesPage/">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-    <div class="container">
-        <nav class="lang-switcher">
-            <a href="../">English</a> |
-            <span>Deutsch</span> |
-            <a href="../es/">Español</a> |
-            <a href="../fr/">Français</a> |
-            <a href="../zh/">中文</a> |
-            <a href="../ko/">한국어</a> |
-            <a href="../ja/">日本語</a>
-        </nav>
-
-        <header>
-            <h1>Anonymize Faces Support</h1>
-            <p class="subtitle">Finden Sie Antworten auf häufig gestellte Fragen – oder senden Sie uns eine E-Mail</p>
-            <p class="subtitle">Hinweis: Die Benutzeroberfläche der App selbst ist derzeit nur auf Englisch verfügbar – Beschriftungen wie „Anonymized“ oder „Realistic Face“ erscheinen dort genau so, wie sie unten in Anführungszeichen stehen.</p>
-        </header>
-
-        <h2>Häufig gestellte Fragen</h2>
-
-        <div class="faq-container">
-
-            <div class="faq-item">
-                <p class="question">Lädt Anonymize Faces meine Fotos oder Videos irgendwohin hoch?</p>
-                <p class="answer">Nein. Die gesamte Gesichtserkennung und Anonymisierung erfolgt vollständig auf Ihrem Gerät – es wird nichts an uns oder an Dritte hochgeladen. Ausführliche Informationen finden Sie in unserer <a href="privacy_policy">Datenschutzerklärung</a>.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="question">Werden dadurch meine Originalfotos verändert oder gelöscht?</p>
-                <p class="answer">Nein. Ihre Originale werden niemals verändert. Anonymisierte Kopien werden in einem separaten Album namens „Anonymized“ in Ihrer Fotomediathek gespeichert, sodass Ihre Originalfotos und -videos genau so bleiben, wie sie waren.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="question">Die App hat ein Gesicht übersehen – wie kann ich das beheben?</p>
-                <p class="answer">Auf dem Überprüfungsbildschirm können Sie von Hand einen Rahmen um alles ziehen, was die automatische Erkennung übersehen hat (ein Gesicht oder alles andere, das Sie abdecken möchten), und es wird im selben Stil wie alles andere anonymisiert.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="question">Ein Ergebnis von „Realistic Face“ sieht seltsam oder fehlerhaft aus – ist etwas kaputt?</p>
-                <p class="answer">Nicht unbedingt. Die Qualität der KI-Generierung auf dem Gerät hängt davon ab, wie groß und deutlich sichtbar das ursprüngliche Gesicht in Ihrem Foto ist. Sie können jedes einzelne Gesicht nach der Verarbeitung neu generieren lassen – tippen Sie darauf und wählen Sie „Try Again“ (erneut versuchen), kostenlos und so oft Sie möchten.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="question">Warum kann ich „Realistic Face“ oder andere Pro-Funktionen nicht bei Videos verwenden?</p>
-                <p class="answer">Die Video-Anonymisierung verwendet derzeit ausschließlich Pixelierung. Die KI-Gesichtsgenerierung arbeitet Bild für Bild ohne Kenntnis der benachbarten Bilder, was bei Videos zu sichtbarem Flackern führen würde, und ist zudem heute noch zu langsam, um auf dem Gerät mit der Bildrate eines Videos zu arbeiten.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="question">Wie schalte ich Pro-Funktionen frei („Realistic Face“, Video-Anonymisierung, benutzerdefinierte Metadaten, Verlauf)?</p>
-                <p class="answer">Pro ist als monatliches oder jährliches Abonnement mit automatischer Verlängerung erhältlich, das direkt in der App erworben werden kann. Die vollständigen Abonnementbedingungen finden Sie in unseren <a href="terms_of_service">Nutzungsbedingungen</a>.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="question">Wie kündige ich mein Abonnement?</p>
-                <p class="answer">Abonnements werden vollständig über Ihre Apple-ID verwaltet, nicht innerhalb der App selbst. Gehen Sie auf Ihrem iPhone zu Einstellungen → Ihr Name oben → Abonnements, suchen Sie Anonymize Faces und kündigen Sie dort.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="question">Entfernt die App Standort- und andere Metadaten aus meinen Fotos?</p>
-                <p class="answer">Ja, standardmäßig werden Standort-, Zeitstempel- und Geräte-Metadaten aus jeder anonymisierten Kopie entfernt. Pro-Abonnenten können in den Einstellungen optional einen benutzerdefinierten Standort und/oder ein Datum festlegen, anstatt sie zu entfernen.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="question">Ich bin mir nicht sicher, ob es mir gefällt – kann ich Pro vor dem Abonnieren testen?</p>
-                <p class="answer">Prüfen Sie in der App, ob aktuell ein Einführungsangebot für den Jahresplan verfügbar ist. Bei Fragen vor dem Abonnieren senden Sie uns gerne eine E-Mail!</p>
-            </div>
-
-        </div>
-
-        <div class="contact-section">
-            <h2>Haben Sie noch Fragen?</h2>
-            <p>Wir versuchen, E-Mails noch am selben Tag zu beantworten – aufgrund von Zeitzonenunterschieden ist das aber nicht immer möglich.</p>
-            <a href="mailto:garazraz@outlook.com?subject=[Anonymize Faces] <Ihr Betreff>" class="contact-button">Kontakt aufnehmen</a>
-        </div>
-
-        <footer>
-            <p>&copy; 2026 Anonymize Faces. Alle Rechte vorbehalten.</p>
-            <p><a href="privacy_policy">Datenschutzerklärung</a> · <a href="terms_of_service">Nutzungsbedingungen</a></p>
-        </footer>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html"><img src="../assets/icon-512.png" alt="" width="30" height="30"><span>Anonymize Faces</span></a>
+    <nav class="nav-links" aria-label="Hauptmenü">
+      <a href="#features">Funktionen</a>
+      <a href="#styles">Stile</a>
+      <a href="#pro">Kostenlos &amp; Pro</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-end">
+      <details class="lang"><summary aria-label="Sprache"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.6 3.5 5.4 3.5 8.5s-1.1 5.9-3.5 8.5c-2.4-2.6-3.5-5.4-3.5-8.5s1.1-5.9 3.5-8.5z"/></svg><span>Deutsch</span></summary><div class="lang-menu"><a href="../index.html" hreflang="en" lang="en">English</a><a href="index.html" hreflang="de" lang="de" aria-current="true">Deutsch</a><a href="../es/index.html" hreflang="es" lang="es">Español</a><a href="../fr/index.html" hreflang="fr" lang="fr">Français</a><a href="../zh/index.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="../ko/index.html" hreflang="ko" lang="ko">한국어</a><a href="../ja/index.html" hreflang="ja" lang="ja">日本語</a></div></details>
+      <a class="btn btn-primary btn-small" href="mailto:garazraz@outlook.com?subject=%5BAnonymize%20Faces%5D%20%3CIhr%20Betreff%3E">Kontakt aufnehmen</a>
     </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow"><b>Neue Gesichter</b>Für iPhone und iPad</span>
+        <h1>Gleiches Foto.<br><span class="grad-text">Andere Menschen.</span></h1>
+        <p class="lead">Anonymize Faces findet die Gesichter in Ihren Fotos und ersetzt sie durch realistische neue oder verdeckt sie mit Mosaik oder Unschärfe. Alles auf Ihrem Gerät.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary btn-large" href="https://apps.apple.com/app/id6799607670">Im App Store ansehen</a>
+          <a class="btn btn-ghost btn-large" href="#how">So funktioniert es</a>
+        </div>
+        <ul class="trust"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Kein Upload</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Kein Konto</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Originale unverändert</span></li></ul>
+      </div>
+      <div class="stage">
+        <div class="phone">
+          <div class="screen">
+            <div class="island"></div>
+            <div class="status" aria-hidden="true"><span>9:41</span><i></i></div>
+            <div class="app-title" aria-hidden="true">Anonymize Faces</div>
+            <p class="app-hint" aria-hidden="true">Ziehen zum Vergleichen. Ihr Original wurde nicht verändert.</p>
+            <div class="ba">
+              <img src="../assets/after.webp" alt="" width="1000" height="1000" draggable="false">
+              <img class="ba-before" src="../assets/before.webp" alt="" width="1000" height="1000" draggable="false">
+              <span class="pill pill-l">Original</span><span class="pill pill-r">Ergebnis</span>
+              <span class="ba-line"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg></i></span>
+              <input type="range" min="0" max="100" value="50" aria-label="Ziehen, um Original und Ergebnis zu vergleichen">
+            </div>
+            <p class="app-caution">Es ist nicht garantiert, dass jedes Gesicht erkannt wird — prüfen Sie das Ergebnis sorgfältig, bevor Sie es speichern.</p>
+            <div class="app-bar" aria-hidden="true"><b>In „Anonymized“ speichern</b><span>Neu beginnen</span></div>
+          </div>
+        </div>
+        <div class="chip chip-b" aria-hidden="true"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5" rx="2.2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg></span><span>Auf diesem iPhone erstellt<small>Kein Upload, keine Cloud</small></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head reveal"><span class="kicker">Funktionen</span><h2>Menschen schützen, das Foto behalten.</h2><p>Die meisten Apps zum Weichzeichnen von Gesichtern können nur das. Diese kann auch ein neues Gesicht an die Stelle des alten setzen.</p></div>
+      <div class="bento"><article class="card reveal wide"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></div><h3>Realistisches Gesicht</h3><p>KI auf Ihrem Gerät erzeugt ein neues, natürlich wirkendes Gesicht anstelle des Originals. So wirkt das Foto weiterhin wie ein echtes Foto.</p></article><article class="card reveal wide"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9.3 4v16M14.7 4v16M4 9.3h16M4 14.7h16"/></svg></div><h3>Gesichtsverpixelung</h3><p>Mosaik, Unschärfe, Deckender Block, Augenbalken oder Silhouette. Jedes Gesicht wird für sich mit voller Stärke abgedeckt, ob allein oder in der Gruppe.</p></article><article class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M12 8.5v7M8.5 12h7"/></svg></div><h3>Alles abdecken</h3><p>Ziehen Sie von Hand einen Rahmen um ein übersehenes Gesicht, ein Kennzeichen, einen Ausweis, ein Dokument oder einen Bildschirm.</p></article><article class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6.5" width="12.5" height="11" rx="2.4"/><path d="M15.5 11l5-3v8l-5-3"/></svg></div><h3>Video, auch mit Stimmverzerrung</h3><p>Verdecken Sie Gesichter in Videos mit Mosaik, Unschärfe oder Deckendem Block und verzerren Sie auf Wunsch die Stimme. Teil von Pro.</p></article><article class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></div><h3>Ort und Datum entfernt</h3><p>Standort, Zeitstempel und Gerätedaten werden standardmäßig aus jeder anonymisierten Kopie entfernt.</p></article><article class="card reveal full"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5" rx="2.2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg></div><h3>Nichts wird hochgeladen</h3><p>Kein Konto, keine Cloud. Ihre Fotos und Videos werden auf Ihrem Gerät verarbeitet, Kopien landen in einem eigenen Album.</p></article></div>
+    </div>
+  </section>
+
+  <section id="styles" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head reveal"><span class="kicker">Stile</span><h2>Unschärfe, Mosaik<br><span class="grad-text">oder ein Augenbalken.</span></h2><p>Wählen Sie den Stil, der zum Foto passt.</p></div>
+      <div class="looks"><figure class="look reveal"><img src="../assets/style-mosaic.webp" alt="" loading="lazy" width="800" height="800" style="object-position:0% 40%"><figcaption>Mosaik</figcaption></figure><figure class="look reveal"><img src="../assets/style-blur.webp" alt="" loading="lazy" width="800" height="800" style="object-position:50% 60%"><figcaption>Unschärfe</figcaption></figure><figure class="look reveal"><img src="../assets/style-eyes.webp" alt="" loading="lazy" width="800" height="800" style="object-position:50% 60%"><figcaption>Augenbalken</figcaption></figure><figure class="look reveal"><img src="../assets/after.webp" alt="" loading="lazy" width="800" height="800" style="object-position:60% 40%"><figcaption>Realistisches Gesicht</figcaption></figure></div>
+    </div>
+  </section>
+
+  <section id="how" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head reveal"><span class="kicker">So funktioniert es</span><h2>In drei Schritten zum anonymisierten Foto.</h2></div>
+      <div class="steps"><div class="step reveal"><h3>Auswählen</h3><p>Wählen Sie Fotos oder ein Video aus. Die App sieht nur, was Sie auswählen.</p></div><div class="step reveal"><h3>Prüfen</h3><p>Alle gefundenen Gesichter sind ausgewählt. Tippen Sie auf ein Gesicht, wenn es nicht abgedeckt werden soll, und ziehen Sie einen Rahmen um alles, was übersehen wurde.</p></div><div class="step reveal"><h3>Speichern</h3><p>Vergleichen Sie Vorher und Nachher und speichern Sie die Kopie im Album „Anonymized“. Ihr Original bleibt, wie es war.</p></div></div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="band-inner reveal">
+        <div>
+          <span class="kicker" style="color:#8fdbe2">Privat von Grund auf</span>
+          <h2>Ihre Fotos bleiben bei Ihnen.</h2>
+          <p>Für Journalisten, die ihre Quellen schützen, für Demonstrierende, Eltern und alle, die Fotos teilen, auf denen auch andere Menschen zu sehen sind.</p>
+          <a href="privacy_policy.html">Datenschutzerklärung lesen →</a>
+        </div>
+        <ul class="band-points"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>Gesichter werden ausschließlich auf Ihrem Gerät erkannt und anonymisiert.</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>Keine Analysedienste, keine Werbung, kein Tracking, keine Absturzberichte.</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>Es ist nicht garantiert, dass jedes Gesicht erkannt wird. Deshalb prüfen Sie jedes Ergebnis, bevor Sie es speichern.</span></li></ul>
+        <svg class="shield-art" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="pro">
+    <div class="wrap">
+      <div class="section-head reveal"><span class="kicker">Kostenlos &amp; Pro</span><h2>Kostenlos starten. Pro, wenn Sie mehr brauchen.</h2><p>Die Gesichtsverpixelung ist für Fotos kostenlos. „Realistisches Gesicht“ können Sie ohne Abo ausprobieren.</p></div>
+      <div class="plans plans-2">
+        <article class="plan reveal"><h3>Anonymize Faces</h3><div class="price">Kostenlos</div><p class="desc">Alles, was Sie brauchen, um Gesichter in Fotos abzudecken.</p><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Alle fünf Stile der Gesichtsverpixelung für Fotos</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Von Hand gezogene Bereiche</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Ort und Datum werden entfernt</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>2 kostenlose Fotos mit „Realistisches Gesicht“</span></li></ul></article>
+        <article class="plan reveal featured"><h3>Anonymize Faces Pro</h3><div class="price">Monatlich oder jährlich</div><p class="desc">Für realistische Gesichter, Videos und mehr Kontrolle.</p><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>„Realistisches Gesicht“ ohne das kostenlose Limit</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Video-Anonymisierung mit optionaler Stimmverzerrung</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Ort und Datum selbst festlegen, statt sie zu entfernen</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Verlauf Ihrer anonymisierten Fotos</span></li></ul></article>
+      </div>
+      <p class="fine">Preise sehen Sie vor dem Kauf in der App in Ihrer Währung. Zahlung, Verlängerung und Kündigung laufen über Apple.</p>
+    </div>
+  </section>
+
+  <section id="faq" style="padding-top:24px">
+    <div class="wrap">
+      <div class="section-head reveal"><span class="kicker">Anonymize Faces Support</span><h2>Häufig gestellte Fragen</h2><p>Finden Sie Antworten auf häufig gestellte Fragen – oder senden Sie uns eine E-Mail</p></div>
+      <div class="faq"><details class="reveal"><summary>Ist Anonymize Faces kostenlos?</summary><div class="a"><p>Die Gesichtsverpixelung ist für Fotos kostenlos, mit allen Stilen. Außerdem können Sie „Realistisches Gesicht“ bei 2 Fotos kostenlos und ohne Abo verwenden. Danach gehört es zu Anonymize Faces Pro, ebenso wie Video, eigener Ort und eigenes Datum sowie der Verlauf.</p></div></details><details class="reveal"><summary>Lädt Anonymize Faces meine Fotos oder Videos irgendwohin hoch?</summary><div class="a"><p>Nein. Die gesamte Gesichtserkennung und Anonymisierung erfolgt vollständig auf Ihrem Gerät – es wird nichts an uns oder an Dritte hochgeladen. Ausführliche Informationen finden Sie in unserer <a href="privacy_policy.html">Datenschutzerklärung</a>.</p></div></details><details class="reveal"><summary>Werden dadurch meine Originalfotos verändert oder gelöscht?</summary><div class="a"><p>Nein. Ihre Originale werden niemals verändert. Anonymisierte Kopien werden in einem separaten Album namens „Anonymized“ in Ihrer Fotomediathek gespeichert, sodass Ihre Originalfotos und -videos genau so bleiben, wie sie waren.</p></div></details><details class="reveal"><summary>Die App hat ein Gesicht übersehen – wie kann ich das beheben?</summary><div class="a"><p>Auf dem Überprüfungsbildschirm können Sie von Hand einen Rahmen um alles ziehen, was die automatische Erkennung übersehen hat (ein Gesicht oder alles andere, das Sie abdecken möchten), und es wird im selben Stil wie alles andere anonymisiert.</p></div></details><details class="reveal"><summary>Ein Ergebnis von „Realistisches Gesicht“ sieht seltsam oder fehlerhaft aus – ist etwas kaputt?</summary><div class="a"><p>Nicht unbedingt. Die Qualität der KI-Generierung auf dem Gerät hängt davon ab, wie groß und deutlich sichtbar das ursprüngliche Gesicht in Ihrem Foto ist. Sie können jedes einzelne Gesicht nach der Verarbeitung neu generieren lassen – tippen Sie darauf und wählen Sie „Erneut versuchen“, kostenlos und so oft Sie möchten.</p></div></details><details class="reveal"><summary>Warum kann ich „Realistisches Gesicht“ oder andere Pro-Funktionen nicht bei Videos verwenden?</summary><div class="a"><p>Die Video-Anonymisierung verwendet derzeit ausschließlich Pixelierung. Die KI-Gesichtsgenerierung arbeitet Bild für Bild ohne Kenntnis der benachbarten Bilder, was bei Videos zu sichtbarem Flackern führen würde, und ist zudem heute noch zu langsam, um auf dem Gerät mit der Bildrate eines Videos zu arbeiten.</p></div></details><details class="reveal"><summary>Wie schalte ich Pro-Funktionen frei („Realistisches Gesicht“, Video-Anonymisierung, benutzerdefinierte Metadaten, Verlauf)?</summary><div class="a"><p>Pro ist als monatliches oder jährliches Abonnement mit automatischer Verlängerung erhältlich, das direkt in der App erworben werden kann. Die vollständigen Abonnementbedingungen finden Sie in unseren <a href="terms_of_service.html">Nutzungsbedingungen</a>.</p></div></details><details class="reveal"><summary>Wie kündige ich mein Abonnement?</summary><div class="a"><p>Abonnements werden vollständig über Ihre Apple-ID verwaltet, nicht innerhalb der App selbst. Gehen Sie auf Ihrem iPhone zu Einstellungen → Ihr Name oben → Abonnements, suchen Sie Anonymize Faces und kündigen Sie dort.</p></div></details><details class="reveal"><summary>Entfernt die App Standort- und andere Metadaten aus meinen Fotos?</summary><div class="a"><p>Ja, standardmäßig werden Standort-, Zeitstempel- und Geräte-Metadaten aus jeder anonymisierten Kopie entfernt. Pro-Abonnenten können in den Einstellungen optional einen benutzerdefinierten Standort und/oder ein Datum festlegen, anstatt sie zu entfernen.</p></div></details><details class="reveal"><summary>Ich bin mir nicht sicher, ob es mir gefällt – kann ich Pro vor dem Abonnieren testen?</summary><div class="a"><p>Prüfen Sie in der App, ob aktuell ein Einführungsangebot für den Jahresplan verfügbar ist. Bei Fragen vor dem Abonnieren senden Sie uns gerne eine E-Mail!</p></div></details><details class="reveal"><summary>Auf welchen Geräten läuft die App?</summary><div class="a"><p>Auf iPhone und iPad ab iOS 26 bzw. iPadOS 26. „Realistisches Gesicht“ lädt sein KI-Modell bei der ersten Verwendung von Apple herunter; Ihre Fotos bleiben auf Ihrem Gerät.</p></div></details><details class="reveal"><summary>Ich habe bereits ein Abo. Wie bekomme ich Pro auf ein neues Gerät?</summary><div class="a"><p>Tippen Sie in den Einstellungen der App auf <strong>Käufe wiederherstellen</strong>, während Sie mit demselben Apple Account angemeldet sind.</p></div></details></div>
+    </div>
+  </section>
+
+  <section id="contact" style="padding-top:24px">
+    <div class="wrap">
+      <div class="contact-card reveal">
+        <img src="../assets/icon-512.png" alt="" width="72" height="72">
+        <h2>Haben Sie noch Fragen?</h2>
+        <p>Wir versuchen, E-Mails noch am selben Tag zu beantworten – aufgrund von Zeitzonenunterschieden ist das aber nicht immer möglich.</p>
+        <a class="btn btn-primary" href="mailto:garazraz@outlook.com?subject=%5BAnonymize%20Faces%5D%20%3CIhr%20Betreff%3E"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="M4 7l8 6 8-6"/></svg>Kontakt aufnehmen</a>
+        <small>garazraz@outlook.com</small>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="index.html"><img src="../assets/icon-512.png" alt="" width="30" height="30"><span>Anonymize Faces</span></a>
+        <p>Gesichter in Fotos und Videos anonymisieren, auf iPhone und iPad.</p>
+      </div>
+      <nav aria-label="Fußzeile">
+        <a href="#faq">FAQ</a>
+        <a href="privacy_policy.html">Datenschutzerklärung</a>
+        <a href="terms_of_service.html">Nutzungsbedingungen</a>
+        <a href="mailto:garazraz@outlook.com?subject=%5BAnonymize%20Faces%5D%20%3CIhr%20Betreff%3E">Kontakt aufnehmen</a>
+      </nav>
+    </div>
+    <div class="foot-langs" aria-label="Sprache"><a href="../index.html" hreflang="en" lang="en">English</a><a href="index.html" hreflang="de" lang="de" aria-current="true">Deutsch</a><a href="../es/index.html" hreflang="es" lang="es">Español</a><a href="../fr/index.html" hreflang="fr" lang="fr">Français</a><a href="../zh/index.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="../ko/index.html" hreflang="ko" lang="ko">한국어</a><a href="../ja/index.html" hreflang="ja" lang="ja">日本語</a></div>
+    <p style="margin-top:20px">© 2026 Anonymize Faces. Alle Rechte vorbehalten.</p>
+  </div>
+</footer>
+<script src="../assets/site.js" defer></script>
 </body>
 </html>

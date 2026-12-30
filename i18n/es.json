@@ -1,0 +1,194 @@
+{
+ "html": "es",
+ "label": "Español",
+ "features": "Funciones",
+ "styles": "Estilos",
+ "pro": "Gratis y Pro",
+ "faq": "Preguntas",
+ "language": "Idioma",
+ "skip": "Ir al contenido",
+ "main": "Principal",
+ "footer": "Pie de página",
+ "desc": "Difumina, pixela o reemplaza caras en tus fotos por otras realistas con IA en tu iPhone o iPad. No se sube nada y tus originales nunca se modifican.",
+ "tag": "Caras nuevas",
+ "eyebrow": "Para iPhone y iPad",
+ "lead": "Anonymize Faces encuentra las caras de tus fotos y las reemplaza por otras nuevas y realistas, o las cubre con un mosaico o un desenfoque. Todo en tu dispositivo.",
+ "store": "Ver en el App Store",
+ "how": "Cómo funciona",
+ "trust": [
+  "No se sube nada",
+  "Sin cuenta",
+  "Originales intactos"
+ ],
+ "slider": "Arrastra para comparar el original con el resultado",
+ "chipb": "Creada en este iPhone",
+ "chipbs": "Sin subir nada, sin nube",
+ "fk": "Funciones",
+ "ft": "Protege a las personas, conserva la foto.",
+ "fs": "La mayoría de las apps solo difuminan caras. Esta también puede poner una cara nueva en lugar de la original.",
+ "cards": [
+  [
+   "sparkle",
+   "Cara realista",
+   "La IA del dispositivo crea una cara nueva y natural en lugar de la original, así que la foto sigue pareciendo una foto de verdad."
+  ],
+  [
+   "grid",
+   "Cara pixelada",
+   "Mosaico, desenfoque, bloque sólido, barra en los ojos o silueta. Cada cara se cubre por separado y con toda la intensidad, sola o en grupo."
+  ],
+  [
+   "draw",
+   "Cubre lo que quieras",
+   "Dibuja a mano un recuadro alrededor de una cara no detectada, una matrícula o placa, un documento de identidad o de otro tipo, o una pantalla."
+  ],
+  [
+   "video",
+   "Video, también la voz",
+   "Cubre caras en video con mosaico, desenfoque o bloque sólido y, si quieres, distorsiona la voz. Incluido en Pro."
+  ],
+  [
+   "pin",
+   "Sin ubicación ni fecha",
+   "La ubicación, la fecha y hora y los datos del dispositivo se eliminan de cada copia anonimizada de forma predeterminada."
+  ],
+  [
+   "lock",
+   "No se sube nada",
+   "Sin cuenta y sin nube. Tus fotos y videos se procesan en tu dispositivo y las copias van a su propio álbum."
+  ]
+ ],
+ "gt": "Desenfoque, mosaico<br><span class=\"grad-text\">o barra en los ojos.</span>",
+ "gs": "Elige el estilo que mejor le vaya a la foto.",
+ "sk": "Cómo funciona",
+ "st": "Tres pasos para una foto más segura.",
+ "steps": [
+  [
+   "Elige",
+   "Selecciona fotos o un video. La app solo ve lo que tú eliges."
+  ],
+  [
+   "Revisa",
+   "Todas las caras detectadas están seleccionadas. Toca una si no quieres cubrirla y dibuja un recuadro alrededor de lo que falte."
+  ],
+  [
+   "Guarda",
+   "Compara el antes y el después y guarda la copia en el álbum “Anonymized”. Tu original se queda como estaba."
+  ]
+ ],
+ "bk": "Privacidad por diseño",
+ "bt": "Tus fotos se quedan contigo.",
+ "bx": "Para periodistas que protegen a sus fuentes, manifestantes, familias y cualquiera que comparta fotos en las que salen otras personas.",
+ "bl": "Leer la Política de privacidad",
+ "points": [
+  "La detección y la anonimización de caras se realizan íntegramente en tu dispositivo.",
+  "Sin analíticas, sin anuncios, sin rastreo y sin informes de fallos.",
+  "No se garantiza que se detecten todas las caras, por eso revisas cada resultado antes de guardarlo."
+ ],
+ "pk": "Gratis y Pro",
+ "pt": "Empieza gratis. Pásate a Pro si necesitas más.",
+ "ps": "“Cara pixelada” es gratis para fotos. También puedes probar “Cara realista” sin suscripción.",
+ "free": "Gratis",
+ "freed": "Todo lo necesario para cubrir caras en fotos.",
+ "freel": [
+  "Los cinco estilos de “Cara pixelada” para fotos",
+  "Zonas dibujadas a mano",
+  "Ubicación y fecha eliminadas",
+  "2 fotos gratis con “Cara realista”"
+ ],
+ "prod": "Mensual o anual",
+ "prop": "Para caras realistas, video y más control.",
+ "prol": [
+  "“Cara realista” sin el límite gratuito",
+  "Anonimización de video con distorsión de voz opcional",
+  "Ubicación y fecha personalizadas en lugar de eliminarlas",
+  "Historial de tus fotos anonimizadas"
+ ],
+ "note": "Los precios se muestran en tu moneda en la app antes de comprar. Apple gestiona el pago, la renovación y la cancelación.",
+ "newfaq": [
+  [
+   "¿Anonymize Faces es gratis?",
+   "“Cara pixelada” es gratis para fotos, con todos sus estilos. También puedes usar “Cara realista” gratis en 2 fotos, sin suscripción. Después forma parte de Anonymize Faces Pro, igual que el video, la ubicación y la fecha personalizadas y el historial."
+  ],
+  [
+   "¿En qué dispositivos funciona?",
+   "En iPhone y iPad con iOS 26 o iPadOS 26, o versiones posteriores. “Cara realista” descarga su modelo de IA desde Apple la primera vez que hace falta; tus fotos se quedan en tu dispositivo."
+  ],
+  [
+   "Ya tengo una suscripción. ¿Cómo activo Pro en un dispositivo nuevo?",
+   "Toca <strong>Restaurar compras</strong> en los ajustes de la app con la sesión iniciada en la misma cuenta de Apple."
+  ]
+ ],
+ "toc": "En esta página",
+ "tagline": "Anonimiza caras en fotos y videos, en tu iPhone y iPad.",
+ "styles_labels": [
+  "Mosaico",
+  "Desenfoque",
+  "Barra en ojos",
+  "Cara realista"
+ ],
+ "app": {
+  "hint": "Arrastra para comparar. Tu original no se ha modificado.",
+  "original": "Original",
+  "result": "Resultado",
+  "save": "Guardar en “Anonymized”",
+  "over": "Empezar de nuevo",
+  "caution": "No se garantiza que se detecten todas las caras. Revisa bien el resultado antes de guardarlo."
+ },
+ "headline": [
+  "La misma foto.",
+  "Otras personas."
+ ],
+ "support": {
+  "title": "Ayuda de Anonymize Faces",
+  "subtitles": [
+   "Consulta las preguntas frecuentes o envíanos un correo"
+  ],
+  "faq_heading": "Preguntas frecuentes",
+  "faq": [
+   [
+    "¿Anonymize Faces sube mis fotos o videos a algún sitio?",
+    "No. Toda la detección de caras y la anonimización se realizan en tu dispositivo: nunca se envía nada, ni a nosotros ni a terceros. Consulta nuestra <a href=\"privacy_policy\">Política de privacidad</a> para conocer todos los detalles."
+   ],
+   [
+    "¿Se modificarán o eliminarán mis fotos originales?",
+    "No. Tus originales nunca se modifican. Las copias anonimizadas se guardan en un álbum aparte de tu fototeca, llamado “Anonymized”, así que tus fotos y videos originales se quedan tal como estaban."
+   ],
+   [
+    "La app no ha detectado una cara. ¿Cómo lo soluciono?",
+    "En la pantalla de revisión puedes dibujar a mano un recuadro alrededor de cualquier cosa que la detección automática haya pasado por alto (una cara o cualquier otra cosa que quieras cubrir) y se anonimizará con el mismo estilo que el resto."
+   ],
+   [
+    "Un resultado de “Cara realista” se ve raro o con defectos. ¿Algo falla?",
+    "No necesariamente. La calidad de la generación con IA en el dispositivo depende del tamaño de la cara original en tu foto y de lo bien que se vea. Después del procesamiento puedes volver a generar cualquier cara por separado: tócala y elige intentarlo de nuevo, sin cargo adicional y tantas veces como quieras."
+   ],
+   [
+    "¿Por qué no puedo usar “Cara realista” en videos?",
+    "Por ahora, los videos se anonimizan únicamente con los estilos de pixelado. La generación de caras con IA trabaja fotograma a fotograma, sin tener en cuenta los fotogramas vecinos, lo que provocaría un parpadeo visible en el video. Además, hoy es demasiado lenta para procesar video en el dispositivo."
+   ],
+   [
+    "¿Cómo desbloqueo las funciones Pro (“Cara realista”, anonimización de video, metadatos personalizados, historial)?",
+    "Pro está disponible como suscripción mensual o anual con renovación automática, que se compra desde la propia app. Consulta nuestros <a href=\"terms_of_service\">Términos de uso</a> para conocer todas las condiciones de la suscripción."
+   ],
+   [
+    "¿Cómo cancelo mi suscripción?",
+    "Las suscripciones se gestionan por completo desde tu cuenta de Apple, no dentro de la app. En tu iPhone, abre Ajustes (o Configuración) → tu nombre en la parte superior → Suscripciones, busca Anonymize Faces y cancélala allí."
+   ],
+   [
+    "¿La app elimina la ubicación y otros metadatos de mis fotos?",
+    "Sí. De forma predeterminada, la ubicación, la fecha y hora y los metadatos del dispositivo se eliminan de todas las copias anonimizadas. Con Pro puedes optar por escribir en su lugar una ubicación personalizada, una fecha personalizada o ambas, en Ajustes."
+   ],
+   [
+    "No sé si me va a gustar. ¿Puedo probar Pro antes de suscribirme?",
+    "Comprueba en la app si hay una oferta introductoria vigente para el plan anual. Si tienes preguntas antes de suscribirte, ¡envíanos un correo!"
+   ]
+  ],
+  "contact_title": "¿Tienes más preguntas?",
+  "contact_text": "Intentamos responder a los correos el mismo día, pero no siempre es posible (en parte por las zonas horarias).",
+  "contact_button": "Escríbenos",
+  "mail_subject": "[Anonymize Faces] <Asunto>",
+  "copyright": "© 2026 Anonymize Faces. Todos los derechos reservados.",
+  "privacy": "Política de privacidad",
+  "terms": "Términos de uso"
+ }
+}

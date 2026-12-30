@@ -1,233 +1,170 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anonymize Faces 지원</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
-            line-height: 1.6;
-            background-color: #f0f7f8;
-            color: #333;
-            padding: 20px;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            background-color: white;
-            border-radius: 12px;
-            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-            padding: 40px;
-        }
-
-        .lang-switcher {
-            text-align: center;
-            margin-bottom: 20px;
-            font-size: 0.95rem;
-        }
-
-        .lang-switcher a {
-            color: #47949e;
-            text-decoration: none;
-            margin: 0 6px;
-        }
-
-        .lang-switcher a:hover {
-            text-decoration: underline;
-        }
-
-        .lang-switcher span {
-            margin: 0 6px;
-            color: #2c5b60;
-            font-weight: 600;
-        }
-
-        header {
-            text-align: center;
-            margin-bottom: 40px;
-        }
-
-        h1 {
-            color: #2c5b60;
-            font-size: 2.5rem;
-            margin-bottom: 10px;
-        }
-
-        .subtitle {
-            color: #718096;
-            font-size: 1.1rem;
-        }
-
-        h2 {
-            color: #2c5b60;
-            font-size: 1.8rem;
-            margin: 30px 0 20px;
-            padding-bottom: 10px;
-            border-bottom: 2px solid #e2e8f0;
-        }
-
-        .faq-container {
-            display: grid;
-            gap: 20px;
-        }
-
-        .faq-item {
-            background-color: #f8fafc;
-            border-radius: 8px;
-            padding: 20px;
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .faq-item:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-        }
-
-        .question {
-            font-weight: 600;
-            color: #2c5b60;
-            font-size: 1.1rem;
-            margin-bottom: 10px;
-        }
-
-        .answer {
-            color: #4a5568;
-        }
-
-        .contact-section {
-            background-color: #eaf5f6;
-            border-radius: 8px;
-            padding: 30px;
-            margin-top: 40px;
-            text-align: center;
-        }
-
-        .contact-section p {
-            margin-bottom: 20px;
-        }
-
-        .contact-button {
-            display: inline-block;
-            background-color: #47949e;
-            color: white;
-            padding: 12px 25px;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: 600;
-            transition: background-color 0.3s ease;
-        }
-
-        .contact-button:hover {
-            background-color: #37767e;
-        }
-
-        footer {
-            margin-top: 50px;
-            text-align: center;
-            color: #718096;
-            font-size: 0.9rem;
-        }
-
-        footer a {
-            color: #47949e;
-            text-decoration: none;
-            transition: color 0.3s ease;
-        }
-
-        footer a:hover {
-            color: #2c5b60;
-            text-decoration: underline;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Anonymize Faces — 같은 사진, 다른 사람.</title>
+  <meta name="description" content="iPhone과 iPad에서 사진 속 얼굴을 블러나 픽셀화로 가리거나, 기기 내 AI로 실사 같은 새 얼굴로 바꾸세요. 사진은 업로드되지 않으며 원본은 변경되지 않습니다.">
+  <meta name="theme-color" content="#f4f9fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#071316" media="(prefers-color-scheme: dark)">
+  <meta name="apple-itunes-app" content="app-id=6799607670">
+  <meta property="og:title" content="Anonymize Faces — 같은 사진, 다른 사람.">
+  <meta property="og:description" content="iPhone과 iPad에서 사진 속 얼굴을 블러나 픽셀화로 가리거나, 기기 내 AI로 실사 같은 새 얼굴로 바꾸세요. 사진은 업로드되지 않으며 원본은 변경되지 않습니다.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://zanz2.github.io/AnonymizeFacesPage/ko/">
+  <meta property="og:image" content="https://zanz2.github.io/AnonymizeFacesPage/assets/icon-512.png">
+  <link rel="canonical" href="https://zanz2.github.io/AnonymizeFacesPage/ko/">
+  <link rel="alternate" hreflang="en" href="https://zanz2.github.io/AnonymizeFacesPage/">
+  <link rel="alternate" hreflang="de" href="https://zanz2.github.io/AnonymizeFacesPage/de/">
+  <link rel="alternate" hreflang="es" href="https://zanz2.github.io/AnonymizeFacesPage/es/">
+  <link rel="alternate" hreflang="fr" href="https://zanz2.github.io/AnonymizeFacesPage/fr/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://zanz2.github.io/AnonymizeFacesPage/zh/">
+  <link rel="alternate" hreflang="ko" href="https://zanz2.github.io/AnonymizeFacesPage/ko/">
+  <link rel="alternate" hreflang="ja" href="https://zanz2.github.io/AnonymizeFacesPage/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://zanz2.github.io/AnonymizeFacesPage/">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-    <div class="container">
-        <nav class="lang-switcher">
-            <a href="../">English</a> |
-            <a href="../de/">Deutsch</a> |
-            <a href="../es/">Español</a> |
-            <a href="../fr/">Français</a> |
-            <a href="../zh/">中文</a> |
-            <span>한국어</span> |
-            <a href="../ja/">日本語</a>
-        </nav>
-
-        <header>
-            <h1>Anonymize Faces 지원</h1>
-            <p class="subtitle">자주 묻는 질문에 대한 답변을 확인하시거나, 이메일로 문의해 주세요</p>
-            <p class="subtitle">안내: 앱 자체의 화면 언어는 현재 영어만 지원됩니다. 아래 따옴표 안에 표시된 "Anonymized", "Realistic Face" 같은 이름은 앱 안에서도 그대로 영어로 나타납니다.</p>
-        </header>
-
-        <h2>자주 묻는 질문</h2>
-
-        <div class="faq-container">
-
-            <div class="faq-item">
-                <p class="question">Anonymize Faces가 제 사진이나 동영상을 어딘가에 업로드하나요?</p>
-                <p class="answer">아니요. 모든 얼굴 감지와 익명화 처리는 기기 내에서만 이루어지며, 저희나 제3자에게 업로드되는 일은 없습니다. 자세한 내용은 <a href="privacy_policy">개인정보 처리방침</a>을 참고해 주세요.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="question">이 과정에서 제 원본 사진이 변경되거나 삭제되나요?</p>
-                <p class="answer">아니요. 원본은 절대 수정되지 않습니다. 익명화된 사본은 사진 보관함 내 "Anonymized"라는 별도 앨범에 저장되므로, 원본 사진과 동영상은 그대로 유지됩니다.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="question">앱이 얼굴 하나를 놓쳤는데, 어떻게 수정하나요?</p>
-                <p class="answer">검토 화면에서 자동 감지가 놓친 부분(얼굴 또는 가리고 싶은 다른 무엇이든) 주변에 직접 손으로 영역을 그릴 수 있으며, 이 영역도 다른 부분과 동일한 스타일로 익명화됩니다.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="question">"Realistic Face" 결과물이 이상하거나 깨져 보이는데, 뭔가 잘못된 건가요?</p>
-                <p class="answer">꼭 그런 것은 아닙니다. 기기 내 AI 생성 품질은 사진 속 원본 얼굴의 크기와 선명도에 따라 달라집니다. 처리 후에는 얼굴 하나하나를 개별적으로 다시 생성할 수 있습니다. 해당 얼굴을 탭한 뒤 "Try Again"(다시 시도)을 선택하면 되며, 추가 비용 없이 원하는 만큼 시도할 수 있습니다.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="question">동영상에서는 왜 "Realistic Face"나 다른 Pro 기능을 사용할 수 없나요?</p>
-                <p class="answer">현재 동영상 익명화는 픽셀화 방식만 지원합니다. AI 얼굴 생성은 프레임 단위로 작동하며 인접한 프레임을 고려하지 않기 때문에 동영상에서 눈에 띄는 깜빡임이 발생할 수 있고, 현재로서는 기기 내에서 동영상 프레임 속도로 처리하기에는 속도도 충분하지 않습니다.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="question">Pro 기능("Realistic Face", 동영상 익명화, 사용자 지정 메타데이터, 기록)은 어떻게 잠금 해제하나요?</p>
-                <p class="answer">Pro는 앱 내에서 구매 가능한 월간 또는 연간 자동 갱신 구독으로 제공됩니다. 전체 구독 조건은 <a href="terms_of_service">이용약관</a>을 참고해 주세요.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="question">구독은 어떻게 취소하나요?</p>
-                <p class="answer">구독은 앱 내부가 아니라 Apple ID를 통해 전적으로 관리됩니다. iPhone에서 설정 → 상단의 본인 이름 → 구독으로 이동한 뒤, Anonymize Faces를 찾아 그곳에서 취소해 주세요.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="question">앱이 사진에서 위치 정보 등의 메타데이터를 제거하나요?</p>
-                <p class="answer">네, 기본적으로 모든 익명화된 사본에서 위치, 타임스탬프, 기기 메타데이터가 제거됩니다. Pro 구독자는 설정에서 이 정보를 제거하는 대신 원하는 위치 및/또는 날짜를 직접 입력하도록 선택할 수도 있습니다.</p>
-            </div>
-
-            <div class="faq-item">
-                <p class="question">마음에 들지 확신이 서지 않는데, 구독 전에 Pro를 체험해 볼 수 있나요?</p>
-                <p class="answer">앱 내에서 연간 요금제에 현재 체험 혜택이 제공되는지 확인해 보세요. 구독 전에 궁금한 점이 있으시면 언제든 이메일로 문의해 주세요!</p>
-            </div>
-
-        </div>
-
-        <div class="contact-section">
-            <h2>더 궁금한 점이 있으신가요?</h2>
-            <p>이메일은 가능한 한 당일에 답변드리려 노력하지만, 시차로 인해 항상 가능한 것은 아닙니다.</p>
-            <a href="mailto:garazraz@outlook.com?subject=[Anonymize Faces] <문의 제목>" class="contact-button">문의하기</a>
-        </div>
-
-        <footer>
-            <p>&copy; 2026 Anonymize Faces. 모든 권리 보유.</p>
-            <p><a href="privacy_policy">개인정보 처리방침</a> · <a href="terms_of_service">이용약관</a></p>
-        </footer>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html"><img src="../assets/icon-512.png" alt="" width="30" height="30"><span>Anonymize Faces</span></a>
+    <nav class="nav-links" aria-label="주 메뉴">
+      <a href="#features">기능</a>
+      <a href="#styles">스타일</a>
+      <a href="#pro">무료 및 Pro</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-end">
+      <details class="lang"><summary aria-label="언어"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.6 3.5 5.4 3.5 8.5s-1.1 5.9-3.5 8.5c-2.4-2.6-3.5-5.4-3.5-8.5s1.1-5.9 3.5-8.5z"/></svg><span>한국어</span></summary><div class="lang-menu"><a href="../index.html" hreflang="en" lang="en">English</a><a href="../de/index.html" hreflang="de" lang="de">Deutsch</a><a href="../es/index.html" hreflang="es" lang="es">Español</a><a href="../fr/index.html" hreflang="fr" lang="fr">Français</a><a href="../zh/index.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="index.html" hreflang="ko" lang="ko" aria-current="true">한국어</a><a href="../ja/index.html" hreflang="ja" lang="ja">日本語</a></div></details>
+      <a class="btn btn-primary btn-small" href="mailto:garazraz@outlook.com?subject=%5BAnonymize%20Faces%5D%20%3C%EB%AC%B8%EC%9D%98%20%EC%A0%9C%EB%AA%A9%3E">문의하기</a>
     </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow"><b>새로운 얼굴</b>iPhone 및 iPad용</span>
+        <h1>같은 사진,<br><span class="grad-text">다른 사람.</span></h1>
+        <p class="lead">Anonymize Faces는 사진 속 얼굴을 찾아 실사 같은 새 얼굴로 바꾸거나 모자이크와 블러로 가립니다. 모두 기기 안에서 이루어집니다.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary btn-large" href="https://apps.apple.com/app/id6799607670">App Store에서 보기</a>
+          <a class="btn btn-ghost btn-large" href="#how">이용 방법 보기</a>
+        </div>
+        <ul class="trust"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>업로드 없음</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>계정 없음</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>원본은 그대로</span></li></ul>
+      </div>
+      <div class="stage">
+        <div class="phone">
+          <div class="screen">
+            <div class="island"></div>
+            <div class="status" aria-hidden="true"><span>9:41</span><i></i></div>
+            <div class="app-title" aria-hidden="true">Anonymize Faces</div>
+            <p class="app-hint" aria-hidden="true">드래그하여 비교하세요. 원본은 변경되지 않았습니다.</p>
+            <div class="ba">
+              <img src="../assets/after.webp" alt="" width="1000" height="1000" draggable="false">
+              <img class="ba-before" src="../assets/before.webp" alt="" width="1000" height="1000" draggable="false">
+              <span class="pill pill-l">원본</span><span class="pill pill-r">결과</span>
+              <span class="ba-line"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg></i></span>
+              <input type="range" min="0" max="100" value="50" aria-label="드래그하여 원본과 결과 비교">
+            </div>
+            <p class="app-caution">모든 얼굴이 감지된다고 보장할 수는 없습니다. 저장하기 전에 결과를 꼼꼼히 확인해 주세요.</p>
+            <div class="app-bar" aria-hidden="true"><b>“Anonymized”에 저장</b><span>처음부터 다시</span></div>
+          </div>
+        </div>
+        <div class="chip chip-b" aria-hidden="true"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5" rx="2.2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg></span><span>이 iPhone에서 생성<small>업로드도 클라우드도 없이</small></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head reveal"><span class="kicker">기능</span><h2>사람은 보호하고, 사진은 그대로.</h2><p>대부분의 얼굴 블러 앱은 블러만 할 수 있습니다. 이 앱은 원래 얼굴 자리에 새 얼굴을 넣을 수도 있습니다.</p></div>
+      <div class="bento"><article class="card reveal wide"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></div><h3>실사 얼굴</h3><p>기기 내 AI가 원래 얼굴 대신 자연스러운 새 얼굴을 생성하여, 결과물도 실제 사진처럼 보입니다.</p></article><article class="card reveal wide"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9.3 4v16M14.7 4v16M4 9.3h16M4 14.7h16"/></svg></div><h3>얼굴 픽셀화</h3><p>모자이크, 블러, 단색 가림, 눈 가리개, 실루엣. 혼자 찍은 사진이든 단체 사진이든 각 얼굴이 독립적으로 충분한 강도로 가려집니다.</p></article><article class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M12 8.5v7M8.5 12h7"/></svg></div><h3>무엇이든 가리기</h3><p>놓친 얼굴이나 번호판, 신분증, 문서, 모니터 화면 등에 직접 영역을 그려 가리세요.</p></article><article class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6.5" width="12.5" height="11" rx="2.4"/><path d="M15.5 11l5-3v8l-5-3"/></svg></div><h3>동영상과 음성까지</h3><p>동영상 속 얼굴을 모자이크, 블러, 단색 가림으로 가리고 원하면 음성도 변조하세요. Pro에 포함됩니다.</p></article><article class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></div><h3>위치와 날짜 제거</h3><p>익명화된 모든 사본에서 위치, 시간, 기기 정보가 기본으로 제거됩니다.</p></article><article class="card reveal full"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5" rx="2.2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg></div><h3>업로드하지 않습니다</h3><p>계정도 클라우드도 없습니다. 사진과 동영상은 기기에서 처리되고 사본은 별도의 앨범에 저장됩니다.</p></article></div>
+    </div>
+  </section>
+
+  <section id="styles" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head reveal"><span class="kicker">스타일</span><h2>블러, 모자이크,<br><span class="grad-text">눈 가리개까지.</span></h2><p>사진에 어울리는 스타일을 선택하세요.</p></div>
+      <div class="looks"><figure class="look reveal"><img src="../assets/style-mosaic.webp" alt="" loading="lazy" width="800" height="800" style="object-position:0% 40%"><figcaption>모자이크</figcaption></figure><figure class="look reveal"><img src="../assets/style-blur.webp" alt="" loading="lazy" width="800" height="800" style="object-position:50% 60%"><figcaption>블러</figcaption></figure><figure class="look reveal"><img src="../assets/style-eyes.webp" alt="" loading="lazy" width="800" height="800" style="object-position:50% 60%"><figcaption>눈 가리개</figcaption></figure><figure class="look reveal"><img src="../assets/after.webp" alt="" loading="lazy" width="800" height="800" style="object-position:60% 40%"><figcaption>실사 얼굴</figcaption></figure></div>
+    </div>
+  </section>
+
+  <section id="how" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head reveal"><span class="kicker">이용 방법</span><h2>세 단계로 더 안전한 사진을.</h2></div>
+      <div class="steps"><div class="step reveal"><h3>선택</h3><p>사진이나 동영상을 고르세요. 앱은 선택한 항목만 볼 수 있습니다.</p></div><div class="step reveal"><h3>검토</h3><p>찾아낸 얼굴은 모두 선택되어 있습니다. 가리지 않을 얼굴은 탭해서 제외하고, 놓친 부분에는 직접 영역을 그리세요.</p></div><div class="step reveal"><h3>저장</h3><p>전후를 비교한 뒤 사본을 “Anonymized” 앨범에 저장하세요. 원본은 그대로 유지됩니다.</p></div></div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="band-inner reveal">
+        <div>
+          <span class="kicker" style="color:#8fdbe2">프라이버시 우선</span>
+          <h2>사진은 내 기기에만.</h2>
+          <p>취재원을 보호하는 기자, 시위 참가자, 부모, 그리고 다른 사람이 함께 찍힌 사진을 공유하는 모든 분을 위해 만들었습니다.</p>
+          <a href="privacy_policy.html">개인정보 처리방침 읽기 →</a>
+        </div>
+        <ul class="band-points"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>얼굴 감지와 익명화는 전적으로 기기 안에서 이루어집니다.</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>분석 도구, 광고, 추적, 충돌 보고가 없습니다.</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>모든 얼굴이 감지된다고 보장할 수는 없으므로, 저장하기 전에 모든 결과를 직접 확인해 주세요.</span></li></ul>
+        <svg class="shield-art" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="pro">
+    <div class="wrap">
+      <div class="section-head reveal"><span class="kicker">무료 및 Pro</span><h2>무료로 시작하고, 필요할 때 Pro로.</h2><p>사진에서는 얼굴 픽셀화를 무료로 사용할 수 있습니다. “실사 얼굴”도 구독 없이 체험해 보세요.</p></div>
+      <div class="plans plans-2">
+        <article class="plan reveal"><h3>Anonymize Faces</h3><div class="price">무료</div><p class="desc">사진 속 얼굴을 가리는 데 필요한 모든 것.</p><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>사진용 얼굴 픽셀화 스타일 5가지 모두</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>직접 그리는 영역</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>위치와 날짜 제거</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>“실사 얼굴” 사진 2장 무료</span></li></ul></article>
+        <article class="plan reveal featured"><h3>Anonymize Faces Pro</h3><div class="price">월간 또는 연간</div><p class="desc">실사 얼굴, 동영상, 더 세밀한 제어가 필요할 때.</p><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>“실사 얼굴” 횟수 제한 없이 사용</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>동영상 익명화 및 음성 변조(선택 사항)</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>제거 대신 원하는 위치와 날짜 입력</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>익명화한 사진 기록</span></li></ul></article>
+      </div>
+      <p class="fine">가격은 구매 전에 앱에서 현지 통화로 표시됩니다. 결제, 갱신, 취소는 Apple에서 처리합니다.</p>
+    </div>
+  </section>
+
+  <section id="faq" style="padding-top:24px">
+    <div class="wrap">
+      <div class="section-head reveal"><span class="kicker">Anonymize Faces 지원</span><h2>자주 묻는 질문</h2><p>자주 묻는 질문에 대한 답변을 확인하시거나, 이메일로 문의해 주세요</p></div>
+      <div class="faq"><details class="reveal"><summary>Anonymize Faces는 무료인가요?</summary><div class="a"><p>얼굴 픽셀화는 모든 스타일을 포함해 사진에 무료로 사용할 수 있습니다. “실사 얼굴”도 구독 없이 사진 2장까지 무료로 사용할 수 있습니다. 그 이후 “실사 얼굴”은 동영상, 사용자 지정 위치 및 날짜, 기록과 함께 Anonymize Faces Pro에 포함됩니다.</p></div></details><details class="reveal"><summary>Anonymize Faces가 제 사진이나 동영상을 어딘가에 업로드하나요?</summary><div class="a"><p>아니요. 모든 얼굴 감지와 익명화 처리는 기기 내에서만 이루어지며, 저희나 제3자에게 업로드되는 일은 없습니다. 자세한 내용은 <a href="privacy_policy.html">개인정보 처리방침</a>을 참고해 주세요.</p></div></details><details class="reveal"><summary>이 과정에서 제 원본 사진이 변경되거나 삭제되나요?</summary><div class="a"><p>아니요. 원본은 절대 수정되지 않습니다. 익명화된 사본은 사진 보관함 내 "Anonymized"라는 별도 앨범에 저장되므로, 원본 사진과 동영상은 그대로 유지됩니다.</p></div></details><details class="reveal"><summary>앱이 얼굴 하나를 놓쳤는데, 어떻게 수정하나요?</summary><div class="a"><p>검토 화면에서 자동 감지가 놓친 부분(얼굴 또는 가리고 싶은 다른 무엇이든) 주변에 직접 손으로 영역을 그릴 수 있으며, 이 영역도 다른 부분과 동일한 스타일로 익명화됩니다.</p></div></details><details class="reveal"><summary>&quot;실사 얼굴&quot; 결과물이 이상하거나 깨져 보이는데, 뭔가 잘못된 건가요?</summary><div class="a"><p>꼭 그런 것은 아닙니다. 기기 내 AI 생성 품질은 사진 속 원본 얼굴의 크기와 선명도에 따라 달라집니다. 처리 후에는 얼굴 하나하나를 개별적으로 다시 생성할 수 있습니다. 해당 얼굴을 탭한 뒤 "다시 시도"를 선택하면 되며, 추가 비용 없이 원하는 만큼 시도할 수 있습니다.</p></div></details><details class="reveal"><summary>동영상에서는 왜 &quot;실사 얼굴&quot;이나 다른 Pro 기능을 사용할 수 없나요?</summary><div class="a"><p>현재 동영상 익명화는 픽셀화 방식만 지원합니다. AI 얼굴 생성은 프레임 단위로 작동하며 인접한 프레임을 고려하지 않기 때문에 동영상에서 눈에 띄는 깜빡임이 발생할 수 있고, 현재로서는 기기 내에서 동영상 프레임 속도로 처리하기에는 속도도 충분하지 않습니다.</p></div></details><details class="reveal"><summary>Pro 기능(&quot;실사 얼굴&quot;, 동영상 익명화, 사용자 지정 메타데이터, 기록)은 어떻게 잠금 해제하나요?</summary><div class="a"><p>Pro는 앱 내에서 구매 가능한 월간 또는 연간 자동 갱신 구독으로 제공됩니다. 전체 구독 조건은 <a href="terms_of_service.html">이용약관</a>을 참고해 주세요.</p></div></details><details class="reveal"><summary>구독은 어떻게 취소하나요?</summary><div class="a"><p>구독은 앱 내부가 아니라 Apple ID를 통해 전적으로 관리됩니다. iPhone에서 설정 → 상단의 본인 이름 → 구독으로 이동한 뒤, Anonymize Faces를 찾아 그곳에서 취소해 주세요.</p></div></details><details class="reveal"><summary>앱이 사진에서 위치 정보 등의 메타데이터를 제거하나요?</summary><div class="a"><p>네, 기본적으로 모든 익명화된 사본에서 위치, 타임스탬프, 기기 메타데이터가 제거됩니다. Pro 구독자는 설정에서 이 정보를 제거하는 대신 원하는 위치 및/또는 날짜를 직접 입력하도록 선택할 수도 있습니다.</p></div></details><details class="reveal"><summary>마음에 들지 확신이 서지 않는데, 구독 전에 Pro를 체험해 볼 수 있나요?</summary><div class="a"><p>앱 내에서 연간 요금제에 현재 체험 혜택이 제공되는지 확인해 보세요. 구독 전에 궁금한 점이 있으시면 언제든 이메일로 문의해 주세요!</p></div></details><details class="reveal"><summary>어떤 기기에서 사용할 수 있나요?</summary><div class="a"><p>iOS 26 또는 iPadOS 26 이상을 실행하는 iPhone과 iPad에서 사용할 수 있습니다. “실사 얼굴”은 처음 사용할 때 Apple에서 AI 모델을 다운로드하며, 사진은 기기에 그대로 남습니다.</p></div></details><details class="reveal"><summary>이미 구독 중인데, 새 기기에서 Pro를 사용하려면 어떻게 하나요?</summary><div class="a"><p>같은 Apple 계정으로 로그인한 상태에서 앱의 설정에 있는 <strong>구매 복원</strong>을 탭하세요.</p></div></details></div>
+    </div>
+  </section>
+
+  <section id="contact" style="padding-top:24px">
+    <div class="wrap">
+      <div class="contact-card reveal">
+        <img src="../assets/icon-512.png" alt="" width="72" height="72">
+        <h2>더 궁금한 점이 있으신가요?</h2>
+        <p>이메일은 가능한 한 당일에 답변드리려 노력하지만, 시차로 인해 항상 가능한 것은 아닙니다.</p>
+        <a class="btn btn-primary" href="mailto:garazraz@outlook.com?subject=%5BAnonymize%20Faces%5D%20%3C%EB%AC%B8%EC%9D%98%20%EC%A0%9C%EB%AA%A9%3E"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="M4 7l8 6 8-6"/></svg>문의하기</a>
+        <small>garazraz@outlook.com</small>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="index.html"><img src="../assets/icon-512.png" alt="" width="30" height="30"><span>Anonymize Faces</span></a>
+        <p>iPhone과 iPad에서 사진과 동영상 속 얼굴을 익명화하세요.</p>
+      </div>
+      <nav aria-label="바닥글">
+        <a href="#faq">FAQ</a>
+        <a href="privacy_policy.html">개인정보 처리방침</a>
+        <a href="terms_of_service.html">이용약관</a>
+        <a href="mailto:garazraz@outlook.com?subject=%5BAnonymize%20Faces%5D%20%3C%EB%AC%B8%EC%9D%98%20%EC%A0%9C%EB%AA%A9%3E">문의하기</a>
+      </nav>
+    </div>
+    <div class="foot-langs" aria-label="언어"><a href="../index.html" hreflang="en" lang="en">English</a><a href="../de/index.html" hreflang="de" lang="de">Deutsch</a><a href="../es/index.html" hreflang="es" lang="es">Español</a><a href="../fr/index.html" hreflang="fr" lang="fr">Français</a><a href="../zh/index.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="index.html" hreflang="ko" lang="ko" aria-current="true">한국어</a><a href="../ja/index.html" hreflang="ja" lang="ja">日本語</a></div>
+    <p style="margin-top:20px">© 2026 Anonymize Faces. 모든 권리 보유.</p>
+  </div>
+</footer>
+<script src="../assets/site.js" defer></script>
 </body>
 </html>

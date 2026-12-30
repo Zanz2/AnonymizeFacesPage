@@ -1,0 +1,194 @@
+{
+ "html": "de",
+ "label": "Deutsch",
+ "features": "Funktionen",
+ "styles": "Stile",
+ "pro": "Kostenlos & Pro",
+ "faq": "FAQ",
+ "language": "Sprache",
+ "skip": "Zum Inhalt springen",
+ "main": "Hauptmenü",
+ "footer": "Fußzeile",
+ "desc": "Gesichter in Fotos verpixeln, weichzeichnen oder per KI durch realistische neue ersetzen, direkt auf iPhone und iPad. Kein Upload, Originale bleiben unverändert.",
+ "tag": "Neue Gesichter",
+ "eyebrow": "Für iPhone und iPad",
+ "lead": "Anonymize Faces findet die Gesichter in Ihren Fotos und ersetzt sie durch realistische neue oder verdeckt sie mit Mosaik oder Unschärfe. Alles auf Ihrem Gerät.",
+ "store": "Im App Store ansehen",
+ "how": "So funktioniert es",
+ "trust": [
+  "Kein Upload",
+  "Kein Konto",
+  "Originale unverändert"
+ ],
+ "slider": "Ziehen, um Original und Ergebnis zu vergleichen",
+ "chipb": "Auf diesem iPhone erstellt",
+ "chipbs": "Kein Upload, keine Cloud",
+ "fk": "Funktionen",
+ "ft": "Menschen schützen, das Foto behalten.",
+ "fs": "Die meisten Apps zum Weichzeichnen von Gesichtern können nur das. Diese kann auch ein neues Gesicht an die Stelle des alten setzen.",
+ "cards": [
+  [
+   "sparkle",
+   "Realistisches Gesicht",
+   "KI auf Ihrem Gerät erzeugt ein neues, natürlich wirkendes Gesicht anstelle des Originals. So wirkt das Foto weiterhin wie ein echtes Foto."
+  ],
+  [
+   "grid",
+   "Gesichtsverpixelung",
+   "Mosaik, Unschärfe, Deckender Block, Augenbalken oder Silhouette. Jedes Gesicht wird für sich mit voller Stärke abgedeckt, ob allein oder in der Gruppe."
+  ],
+  [
+   "draw",
+   "Alles abdecken",
+   "Ziehen Sie von Hand einen Rahmen um ein übersehenes Gesicht, ein Kennzeichen, einen Ausweis, ein Dokument oder einen Bildschirm."
+  ],
+  [
+   "video",
+   "Video, auch mit Stimmverzerrung",
+   "Verdecken Sie Gesichter in Videos mit Mosaik, Unschärfe oder Deckendem Block und verzerren Sie auf Wunsch die Stimme. Teil von Pro."
+  ],
+  [
+   "pin",
+   "Ort und Datum entfernt",
+   "Standort, Zeitstempel und Gerätedaten werden standardmäßig aus jeder anonymisierten Kopie entfernt."
+  ],
+  [
+   "lock",
+   "Nichts wird hochgeladen",
+   "Kein Konto, keine Cloud. Ihre Fotos und Videos werden auf Ihrem Gerät verarbeitet, Kopien landen in einem eigenen Album."
+  ]
+ ],
+ "gt": "Unschärfe, Mosaik<br><span class=\"grad-text\">oder ein Augenbalken.</span>",
+ "gs": "Wählen Sie den Stil, der zum Foto passt.",
+ "sk": "So funktioniert es",
+ "st": "In drei Schritten zum anonymisierten Foto.",
+ "steps": [
+  [
+   "Auswählen",
+   "Wählen Sie Fotos oder ein Video aus. Die App sieht nur, was Sie auswählen."
+  ],
+  [
+   "Prüfen",
+   "Alle gefundenen Gesichter sind ausgewählt. Tippen Sie auf ein Gesicht, wenn es nicht abgedeckt werden soll, und ziehen Sie einen Rahmen um alles, was übersehen wurde."
+  ],
+  [
+   "Speichern",
+   "Vergleichen Sie Vorher und Nachher und speichern Sie die Kopie im Album „Anonymized“. Ihr Original bleibt, wie es war."
+  ]
+ ],
+ "bk": "Privat von Grund auf",
+ "bt": "Ihre Fotos bleiben bei Ihnen.",
+ "bx": "Für Journalisten, die ihre Quellen schützen, für Demonstrierende, Eltern und alle, die Fotos teilen, auf denen auch andere Menschen zu sehen sind.",
+ "bl": "Datenschutzerklärung lesen",
+ "points": [
+  "Gesichter werden ausschließlich auf Ihrem Gerät erkannt und anonymisiert.",
+  "Keine Analysedienste, keine Werbung, kein Tracking, keine Absturzberichte.",
+  "Es ist nicht garantiert, dass jedes Gesicht erkannt wird. Deshalb prüfen Sie jedes Ergebnis, bevor Sie es speichern."
+ ],
+ "pk": "Kostenlos & Pro",
+ "pt": "Kostenlos starten. Pro, wenn Sie mehr brauchen.",
+ "ps": "Die Gesichtsverpixelung ist für Fotos kostenlos. „Realistisches Gesicht“ können Sie ohne Abo ausprobieren.",
+ "free": "Kostenlos",
+ "freed": "Alles, was Sie brauchen, um Gesichter in Fotos abzudecken.",
+ "freel": [
+  "Alle fünf Stile der Gesichtsverpixelung für Fotos",
+  "Von Hand gezogene Bereiche",
+  "Ort und Datum werden entfernt",
+  "2 kostenlose Fotos mit „Realistisches Gesicht“"
+ ],
+ "prod": "Monatlich oder jährlich",
+ "prop": "Für realistische Gesichter, Videos und mehr Kontrolle.",
+ "prol": [
+  "„Realistisches Gesicht“ ohne das kostenlose Limit",
+  "Video-Anonymisierung mit optionaler Stimmverzerrung",
+  "Ort und Datum selbst festlegen, statt sie zu entfernen",
+  "Verlauf Ihrer anonymisierten Fotos"
+ ],
+ "note": "Preise sehen Sie vor dem Kauf in der App in Ihrer Währung. Zahlung, Verlängerung und Kündigung laufen über Apple.",
+ "newfaq": [
+  [
+   "Ist Anonymize Faces kostenlos?",
+   "Die Gesichtsverpixelung ist für Fotos kostenlos, mit allen Stilen. Außerdem können Sie „Realistisches Gesicht“ bei 2 Fotos kostenlos und ohne Abo verwenden. Danach gehört es zu Anonymize Faces Pro, ebenso wie Video, eigener Ort und eigenes Datum sowie der Verlauf."
+  ],
+  [
+   "Auf welchen Geräten läuft die App?",
+   "Auf iPhone und iPad ab iOS 26 bzw. iPadOS 26. „Realistisches Gesicht“ lädt sein KI-Modell bei der ersten Verwendung von Apple herunter; Ihre Fotos bleiben auf Ihrem Gerät."
+  ],
+  [
+   "Ich habe bereits ein Abo. Wie bekomme ich Pro auf ein neues Gerät?",
+   "Tippen Sie in den Einstellungen der App auf <strong>Käufe wiederherstellen</strong>, während Sie mit demselben Apple Account angemeldet sind."
+  ]
+ ],
+ "toc": "Auf dieser Seite",
+ "tagline": "Gesichter in Fotos und Videos anonymisieren, auf iPhone und iPad.",
+ "styles_labels": [
+  "Mosaik",
+  "Unschärfe",
+  "Augenbalken",
+  "Realistisches Gesicht"
+ ],
+ "app": {
+  "hint": "Ziehen zum Vergleichen. Ihr Original wurde nicht verändert.",
+  "original": "Original",
+  "result": "Ergebnis",
+  "save": "In „Anonymized“ speichern",
+  "over": "Neu beginnen",
+  "caution": "Es ist nicht garantiert, dass jedes Gesicht erkannt wird — prüfen Sie das Ergebnis sorgfältig, bevor Sie es speichern."
+ },
+ "headline": [
+  "Gleiches Foto.",
+  "Andere Menschen."
+ ],
+ "support": {
+  "title": "Anonymize Faces Support",
+  "subtitles": [
+   "Finden Sie Antworten auf häufig gestellte Fragen – oder senden Sie uns eine E-Mail"
+  ],
+  "faq_heading": "Häufig gestellte Fragen",
+  "faq": [
+   [
+    "Lädt Anonymize Faces meine Fotos oder Videos irgendwohin hoch?",
+    "Nein. Die gesamte Gesichtserkennung und Anonymisierung erfolgt vollständig auf Ihrem Gerät – es wird nichts an uns oder an Dritte hochgeladen. Ausführliche Informationen finden Sie in unserer <a href=\"privacy_policy\">Datenschutzerklärung</a>."
+   ],
+   [
+    "Werden dadurch meine Originalfotos verändert oder gelöscht?",
+    "Nein. Ihre Originale werden niemals verändert. Anonymisierte Kopien werden in einem separaten Album namens „Anonymized“ in Ihrer Fotomediathek gespeichert, sodass Ihre Originalfotos und -videos genau so bleiben, wie sie waren."
+   ],
+   [
+    "Die App hat ein Gesicht übersehen – wie kann ich das beheben?",
+    "Auf dem Überprüfungsbildschirm können Sie von Hand einen Rahmen um alles ziehen, was die automatische Erkennung übersehen hat (ein Gesicht oder alles andere, das Sie abdecken möchten), und es wird im selben Stil wie alles andere anonymisiert."
+   ],
+   [
+    "Ein Ergebnis von „Realistisches Gesicht“ sieht seltsam oder fehlerhaft aus – ist etwas kaputt?",
+    "Nicht unbedingt. Die Qualität der KI-Generierung auf dem Gerät hängt davon ab, wie groß und deutlich sichtbar das ursprüngliche Gesicht in Ihrem Foto ist. Sie können jedes einzelne Gesicht nach der Verarbeitung neu generieren lassen – tippen Sie darauf und wählen Sie „Erneut versuchen“, kostenlos und so oft Sie möchten."
+   ],
+   [
+    "Warum kann ich „Realistisches Gesicht“ oder andere Pro-Funktionen nicht bei Videos verwenden?",
+    "Die Video-Anonymisierung verwendet derzeit ausschließlich Pixelierung. Die KI-Gesichtsgenerierung arbeitet Bild für Bild ohne Kenntnis der benachbarten Bilder, was bei Videos zu sichtbarem Flackern führen würde, und ist zudem heute noch zu langsam, um auf dem Gerät mit der Bildrate eines Videos zu arbeiten."
+   ],
+   [
+    "Wie schalte ich Pro-Funktionen frei („Realistisches Gesicht“, Video-Anonymisierung, benutzerdefinierte Metadaten, Verlauf)?",
+    "Pro ist als monatliches oder jährliches Abonnement mit automatischer Verlängerung erhältlich, das direkt in der App erworben werden kann. Die vollständigen Abonnementbedingungen finden Sie in unseren <a href=\"terms_of_service\">Nutzungsbedingungen</a>."
+   ],
+   [
+    "Wie kündige ich mein Abonnement?",
+    "Abonnements werden vollständig über Ihre Apple-ID verwaltet, nicht innerhalb der App selbst. Gehen Sie auf Ihrem iPhone zu Einstellungen → Ihr Name oben → Abonnements, suchen Sie Anonymize Faces und kündigen Sie dort."
+   ],
+   [
+    "Entfernt die App Standort- und andere Metadaten aus meinen Fotos?",
+    "Ja, standardmäßig werden Standort-, Zeitstempel- und Geräte-Metadaten aus jeder anonymisierten Kopie entfernt. Pro-Abonnenten können in den Einstellungen optional einen benutzerdefinierten Standort und/oder ein Datum festlegen, anstatt sie zu entfernen."
+   ],
+   [
+    "Ich bin mir nicht sicher, ob es mir gefällt – kann ich Pro vor dem Abonnieren testen?",
+    "Prüfen Sie in der App, ob aktuell ein Einführungsangebot für den Jahresplan verfügbar ist. Bei Fragen vor dem Abonnieren senden Sie uns gerne eine E-Mail!"
+   ]
+  ],
+  "contact_title": "Haben Sie noch Fragen?",
+  "contact_text": "Wir versuchen, E-Mails noch am selben Tag zu beantworten – aufgrund von Zeitzonenunterschieden ist das aber nicht immer möglich.",
+  "contact_button": "Kontakt aufnehmen",
+  "mail_subject": "[Anonymize Faces] <Ihr Betreff>",
+  "copyright": "© 2026 Anonymize Faces. Alle Rechte vorbehalten.",
+  "privacy": "Datenschutzerklärung",
+  "terms": "Nutzungsbedingungen"
+ }
+}
